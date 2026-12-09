@@ -1652,58 +1652,6 @@
       "firstSeenAt": "2026-11-16T06:26:57.629Z"
     },
     {
-      "title": "ミニライブ&特典会",
-      "artist": "Lumi7’s",
-      "venue": "HMV&BOOKS NAMBA",
-      "date": "2026-12-08",
-      "time": "18:00",
-      "url": "https://www.hmv.co.jp/store/event/56825/",
-      "sourceId": "hmv-other",
-      "kind": "",
-      "id": "hmv-other:2026-12-08:18:00:https://www.hmv.co.jp/store/event/56825/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
-      "firstSeenAt": "2026-11-30T08:19:02.980Z"
-    },
-    {
-      "title": "ミニライブ&特典会",
-      "artist": "Last Prince",
-      "venue": "HMV&BOOKS SHIBUYA",
-      "date": "2026-12-08",
-      "time": "18:30",
-      "url": "https://www.hmv.co.jp/store/event/56688/",
-      "sourceId": "hmv-shibuya",
-      "kind": "",
-      "id": "hmv-shibuya:2026-12-08:18:30:https://www.hmv.co.jp/store/event/56688/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
-      "firstSeenAt": "2026-11-11T06:16:42.683Z"
-    },
-    {
-      "id": "vv-all:2026-12-08:19:10:https://www.village-v.co.jp/event/031728/",
-      "title": "【SOMOSOMO「ハシャゲ！ニッポン！」リリースイベント】 inVV渋谷本店",
-      "artist": "SOMOSOMO「ハシャゲ！ニッポン！」リリースイベント",
-      "venue": "渋谷本店",
-      "date": "2026-12-08",
-      "time": "19:10",
-      "url": "https://www.village-v.co.jp/event/031728/",
-      "sourceId": "vv-all",
-      "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
-      "firstSeenAt": "2026-12-08T10:55:00.868Z"
-    },
-    {
-      "title": "【豆柴の大群】12/8(火）FCイベント「WELCOME TO豆粒の大群 vol.22」開催決定!!",
-      "artist": "豆柴の大群",
-      "venue": "タワーレコード渋谷店",
-      "date": "2026-12-08",
-      "time": "19:30",
-      "url": "https://towershibuya.jp/2026/12/08/237382",
-      "sourceId": "tower-shibuya",
-      "kind": "",
-      "id": "tower-shibuya:2026-12-08:19:30:https://towershibuya.jp/2026/12/08/237382",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
-      "firstSeenAt": "2026-11-18T07:26:26.997Z"
-    },
-    {
       "title": "特典会",
       "artist": "NMB48",
       "venue": "HMV&BOOKS NAMBA",
@@ -1713,7 +1661,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-09:12:00:https://www.hmv.co.jp/store/event/56850/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-05T07:43:50.135Z"
     },
     {
@@ -1726,7 +1674,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-09:12:10:https://www.hmv.co.jp/store/event/56810/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-27T08:29:28.907Z"
     },
     {
@@ -1739,7 +1687,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-09:12:30:https://www.hmv.co.jp/store/event/56632/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-31T05:39:01.368Z"
     },
     {
@@ -1752,7 +1700,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-09:16:00:https://www.hmv.co.jp/store/event/56788/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-22T06:45:41.885Z"
     },
     {
@@ -1765,7 +1713,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-09:18:30:https://towershibuya.jp/2026/12/09/237000",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-11-08T05:58:59.437Z"
     },
     {
@@ -1778,7 +1726,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-09:19:00:https://towershibuya.jp/2026/12/09/235672",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-10-31T05:39:01.368Z"
     },
     {
@@ -1791,7 +1739,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-09:19:00:https://towershibuya.jp/2026/12/09/236027",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-10-31T05:39:01.368Z"
     },
     {
@@ -1804,7 +1752,7 @@
       "url": "https://www.village-v.co.jp/event/031695/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-02T21:37:02.402Z"
     },
     {
@@ -1817,7 +1765,7 @@
       "url": "https://www.village-v.co.jp/event/031638/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-11-13T06:43:15.414Z"
     },
     {
@@ -1830,21 +1778,8 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-10:time-unknown:https://towershibuya.jp/2026/12/10/236726",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-11-04T06:19:52.297Z"
-    },
-    {
-      "id": "vv-all:2026-12-10:12:00:https://www.village-v.co.jp/event/031699/",
-      "title": "【20SI.】 フリーライブ in VV渋谷本店",
-      "artist": "20SI.",
-      "venue": "渋谷本店",
-      "date": "2026-12-10",
-      "time": "12:00",
-      "url": "https://www.village-v.co.jp/event/031699/",
-      "sourceId": "vv-all",
-      "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
-      "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
       "title": "トークショー",
@@ -1856,7 +1791,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-10:17:00:https://www.hmv.co.jp/store/event/56754/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-21T07:05:09.039Z"
     },
     {
@@ -1869,7 +1804,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-10:18:30:https://www.hmv.co.jp/store/event/56615/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-29T05:46:51.605Z"
     },
     {
@@ -1882,7 +1817,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-10:18:30:https://www.hmv.co.jp/store/event/56590/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-05T07:43:50.135Z"
     },
     {
@@ -1895,7 +1830,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-10:19:00:https://towershibuya.jp/2026/12/10/238164",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-02T21:37:02.402Z"
     },
     {
@@ -1925,6 +1860,19 @@
       "firstSeenAt": "2026-11-16T06:26:57.629Z"
     },
     {
+      "id": "vv-all:2026-12-10:19:00:https://www.village-v.co.jp/event/031699/",
+      "title": "【20SI.】 フリーライブ in VV渋谷本店",
+      "artist": "20SI.",
+      "venue": "渋谷本店",
+      "date": "2026-12-10",
+      "time": "19:00",
+      "url": "https://www.village-v.co.jp/event/031699/",
+      "sourceId": "vv-all",
+      "kind": "",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
+      "firstSeenAt": "2026-12-09T11:18:46.795Z"
+    },
+    {
       "title": "【吉川茉優/アップアップガールズ（２）】合同リリースイベント＠タワーレコード渋谷店5Fイベントスペース",
       "artist": "アップアップガールズ（2） / 吉川茉優",
       "venue": "タワーレコード渋谷店",
@@ -1934,7 +1882,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-10:19:30:https://towershibuya.jp/2026/12/10/238354",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-07T08:07:04.124Z"
     },
     {
@@ -1947,7 +1895,7 @@
       "url": "https://www.village-v.co.jp/event/031684/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.017Z",
       "firstSeenAt": "2026-11-28T07:46:41.400Z"
     },
     {
@@ -1973,7 +1921,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-11:19:00:https://towershibuya.jp/2026/12/11/237130",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-11-13T06:43:15.414Z"
     },
     {
@@ -1986,7 +1934,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-11:19:00:https://towershibuya.jp/2026/12/11/238168",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-02T21:37:02.402Z"
     },
     {
@@ -1999,7 +1947,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-11:19:00:https://towershibuya.jp/2026/12/11/238357",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-05T07:43:50.135Z"
     },
     {
@@ -2012,7 +1960,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-11:19:00:https://towershibuya.jp/2026/12/11/236560",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-11-01T06:01:53.804Z"
     },
     {
@@ -2064,7 +2012,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-11:19:00:https://www.hmv.co.jp/store/event/56485/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-10T05:51:45.948Z"
     },
     {
@@ -2077,7 +2025,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-11:19:30:https://www.hmv.co.jp/store/event/56488/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-10T05:51:45.948Z"
     },
     {
@@ -2103,7 +2051,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-12:11:00:https://www.hmv.co.jp/store/event/56461/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-07T05:58:14.107Z"
     },
     {
@@ -2116,7 +2064,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-12:11:00:https://www.hmv.co.jp/store/event/56069/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": null
     },
     {
@@ -2129,7 +2077,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-12:12:00:https://www.hmv.co.jp/store/event/56864/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-06T07:29:41.435Z"
     },
     {
@@ -2142,7 +2090,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-12:12:00:https://www.hmv.co.jp/store/event/56516/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-19T04:39:33.049Z"
     },
     {
@@ -2155,7 +2103,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-12:12:00:https://www.hmv.co.jp/store/event/56833/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-01T16:02:38.358Z"
     },
     {
@@ -2168,7 +2116,7 @@
       "url": "https://www.village-v.co.jp/event/031726/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-08T10:55:00.868Z"
     },
     {
@@ -2181,7 +2129,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-12:12:15:https://towershibuya.jp/2026/12/12/238373",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-06T07:29:41.435Z"
     },
     {
@@ -2194,7 +2142,7 @@
       "url": "https://www.village-v.co.jp/event/031659/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.017Z",
       "firstSeenAt": "2026-11-20T07:14:02.751Z"
     },
     {
@@ -2207,7 +2155,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-12:13:00:https://towershibuya.jp/2026/12/12/238125",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-01T16:02:38.358Z"
     },
     {
@@ -2285,7 +2233,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-12:13:00:https://www.hmv.co.jp/store/event/56442/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-13T06:43:15.414Z"
     },
     {
@@ -2298,7 +2246,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-12:13:00:https://www.hmv.co.jp/store/event/56738/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-15T06:29:29.870Z"
     },
     {
@@ -2311,7 +2259,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-12:13:00:https://www.hmv.co.jp/store/event/56675/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-09T06:25:18.805Z"
     },
     {
@@ -2324,7 +2272,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-12:13:15:https://www.hmv.co.jp/store/event/56256/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": null
     },
     {
@@ -2337,7 +2285,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-12:13:30:https://www.hmv.co.jp/store/event/56563/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-23T04:48:04.451Z"
     },
     {
@@ -2350,7 +2298,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-12:14:00:https://towershibuya.jp/2026/12/12/235578",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-10-31T05:39:01.368Z"
     },
     {
@@ -2363,7 +2311,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-12:14:00:https://towershibuya.jp/2026/12/12/235404",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-10-31T05:39:01.368Z"
     },
     {
@@ -2376,7 +2324,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-12:14:00:https://www.hmv.co.jp/store/event/56843/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-08T10:55:00.868Z"
     },
     {
@@ -2389,7 +2337,7 @@
       "url": "https://www.village-v.co.jp/event/031688/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-01T16:02:38.358Z"
     },
     {
@@ -2402,7 +2350,7 @@
       "url": "https://www.village-v.co.jp/event/031732/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.017Z",
       "firstSeenAt": "2026-12-08T10:55:00.868Z"
     },
     {
@@ -2415,7 +2363,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-12:15:15:https://www.hmv.co.jp/store/event/56548/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-24T04:35:12.977Z"
     },
     {
@@ -2428,7 +2376,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-12:17:00:https://towershibuya.jp/2026/12/12/237018",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-11-09T06:25:18.805Z"
     },
     {
@@ -2441,7 +2389,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-12:17:30:https://towershibuya.jp/2026/12/12/238496",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-08T10:55:00.868Z"
     },
     {
@@ -2454,7 +2402,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-12:17:30:https://towershibuya.jp/2026/12/12/238488",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-08T10:55:00.868Z"
     },
     {
@@ -2467,7 +2415,7 @@
       "url": "https://www.village-v.co.jp/event/031727/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-08T10:55:00.868Z"
     },
     {
@@ -2480,7 +2428,7 @@
       "url": "https://www.village-v.co.jp/event/031700/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-08T10:55:00.868Z"
     },
     {
@@ -2493,7 +2441,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-13:11:30:https://www.hmv.co.jp/store/event/56231/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": null
     },
     {
@@ -2506,7 +2454,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-13:12:00:https://towershibuya.jp/2026/12/13/238166",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-02T21:37:02.402Z"
     },
     {
@@ -2519,7 +2467,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-13:12:00:https://www.hmv.co.jp/store/event/56071/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": null
     },
     {
@@ -2532,7 +2480,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-13:12:00:https://www.hmv.co.jp/store/event/56820/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-28T07:46:41.400Z"
     },
     {
@@ -2545,7 +2493,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-13:12:00:https://www.hmv.co.jp/store/event/56853/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-08T10:55:00.868Z"
     },
     {
@@ -2558,7 +2506,7 @@
       "url": "https://www.village-v.co.jp/event/031686/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-02T21:37:02.402Z"
     },
     {
@@ -2623,7 +2571,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-13:13:00:https://www.hmv.co.jp/store/event/56401/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": null
     },
     {
@@ -2636,7 +2584,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-13:13:00:https://www.hmv.co.jp/store/event/56861/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-06T07:29:41.435Z"
     },
     {
@@ -2649,7 +2597,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-13:13:00:https://www.hmv.co.jp/store/event/56581/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-30T05:47:15.380Z"
     },
     {
@@ -2662,7 +2610,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-13:13:00:https://www.hmv.co.jp/store/event/56865/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-06T07:29:41.435Z"
     },
     {
@@ -2675,7 +2623,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-13:13:00:https://www.hmv.co.jp/store/event/56785/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-21T07:05:09.039Z"
     },
     {
@@ -2688,7 +2636,7 @@
       "url": "https://www.village-v.co.jp/event/031729/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.017Z",
       "firstSeenAt": "2026-12-08T10:55:00.868Z"
     },
     {
@@ -2714,7 +2662,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-13:14:45:https://www.hmv.co.jp/store/event/56549/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-24T04:35:12.977Z"
     },
     {
@@ -2727,7 +2675,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-13:15:00:https://towershibuya.jp/2026/12/13/238184",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-02T21:37:02.402Z"
     },
     {
@@ -2740,7 +2688,7 @@
       "url": "https://www.village-v.co.jp/event/031687/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-02T21:37:02.402Z"
     },
     {
@@ -2753,7 +2701,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-13:16:00:https://towershibuya.jp/2026/12/13/236447",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-10-31T05:39:01.368Z"
     },
     {
@@ -2766,7 +2714,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-13:16:00:https://www.hmv.co.jp/store/event/56852/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-08T10:55:00.868Z"
     },
     {
@@ -2779,7 +2727,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-13:18:00:https://towershibuya.jp/2026/12/13/238186",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-02T21:37:02.402Z"
     },
     {
@@ -2831,7 +2779,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-14:time-unknown:https://towershibuya.jp/2026/12/14/236250",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-10-31T05:39:01.368Z"
     },
     {
@@ -2844,7 +2792,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-14:15:00:https://www.hmv.co.jp/store/event/56644/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-01T06:01:53.804Z"
     },
     {
@@ -2870,7 +2818,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-14:19:00:https://towershibuya.jp/2026/12/14/238446",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-08T10:55:00.868Z"
     },
     {
@@ -2896,7 +2844,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-14:19:00:https://www.hmv.co.jp/store/event/56862/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-06T07:29:41.435Z"
     },
     {
@@ -2909,7 +2857,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-14:19:10:https://www.hmv.co.jp/store/event/56869/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-08T10:55:00.868Z"
     },
     {
@@ -2922,7 +2870,7 @@
       "url": "https://www.village-v.co.jp/event/031692/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.726Z",
+      "fetchedAt": "2026-12-09T11:18:54.017Z",
       "firstSeenAt": "2026-12-01T16:02:38.358Z"
     },
     {
@@ -2935,7 +2883,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-15:16:00:https://towershibuya.jp/2026/12/15/237286",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-11-21T07:05:09.039Z"
     },
     {
@@ -2948,7 +2896,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-15:16:30:https://www.hmv.co.jp/store/event/56849/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-05T07:43:50.135Z"
     },
     {
@@ -2961,7 +2909,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-15:17:00:https://www.hmv.co.jp/store/event/56756/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-21T07:05:09.039Z"
     },
     {
@@ -2974,7 +2922,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-15:19:00:https://towershibuya.jp/2026/12/15/237558",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-11-21T07:05:09.039Z"
     },
     {
@@ -3000,7 +2948,7 @@
       "url": "https://www.village-v.co.jp/event/031586/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-10-31T05:39:01.368Z"
     },
     {
@@ -3013,7 +2961,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-16:16:30:https://towershibuya.jp/2026/12/16/238341",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-06T07:29:41.435Z"
     },
     {
@@ -3039,7 +2987,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-16:18:15:https://www.hmv.co.jp/store/event/56866/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-07T08:07:04.124Z"
     },
     {
@@ -3052,7 +3000,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-16:18:30:https://www.hmv.co.jp/store/event/56721/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-20T07:14:02.751Z"
     },
     {
@@ -3078,7 +3026,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-16:19:00:https://www.hmv.co.jp/store/event/56669/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-07T05:56:52.047Z"
     },
     {
@@ -3091,8 +3039,21 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-16:19:00:https://www.hmv.co.jp/store/event/56637/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-31T05:39:01.368Z"
+    },
+    {
+      "id": "vv-all:2026-12-16:19:00:https://www.village-v.co.jp/event/031733/",
+      "title": "YumeLia　「タイトル未定」発売記念イベント inVV渋谷本店",
+      "artist": "YumeLia",
+      "venue": "渋谷本店",
+      "date": "2026-12-16",
+      "time": "19:00",
+      "url": "https://www.village-v.co.jp/event/031733/",
+      "sourceId": "vv-all",
+      "kind": "",
+      "fetchedAt": "2026-12-09T11:18:54.017Z",
+      "firstSeenAt": "2026-12-09T11:18:46.795Z"
     },
     {
       "title": "【Sitissy luvit】インストアイベント",
@@ -3104,7 +3065,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-16:19:30:https://towershibuya.jp/2026/12/16/237771",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-11-22T06:45:41.885Z"
     },
     {
@@ -3117,7 +3078,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-17:15:00:https://www.hmv.co.jp/store/event/56760/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-06T07:29:41.435Z"
     },
     {
@@ -3130,7 +3091,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-17:17:00:https://www.hmv.co.jp/store/event/56755/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-21T07:05:09.039Z"
     },
     {
@@ -3147,19 +3108,6 @@
       "firstSeenAt": "2026-11-16T06:26:57.629Z"
     },
     {
-      "title": "【玲里】6thアルバム『Classic Ray』発売記念！難波弘之を迎えたミニライブ＆サイン会",
-      "artist": "玲里",
-      "venue": "タワーレコード渋谷店",
-      "date": "2026-12-17",
-      "time": "18:30",
-      "url": "https://towershibuya.jp/2026/12/17/237233",
-      "sourceId": "tower-shibuya",
-      "kind": "",
-      "id": "tower-shibuya:2026-12-17:18:30:https://towershibuya.jp/2026/12/17/237233",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
-      "firstSeenAt": "2026-11-15T06:29:29.870Z"
-    },
-    {
       "title": "【二丁目の魁カミングアウト】『FREE インストア GAY LIVE』",
       "artist": "二丁目の魁カミングアウト",
       "venue": "タワーレコード渋谷店",
@@ -3169,8 +3117,21 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-17:18:30:https://towershibuya.jp/2026/12/17/238473",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-08T10:55:00.868Z"
+    },
+    {
+      "title": "【玲里】6thアルバム『Classic Ray』発売記念！難波弘之を迎えたミニライブ＆サイン会",
+      "artist": "玲里",
+      "venue": "タワーレコード渋谷店",
+      "date": "2026-12-17",
+      "time": "18:30",
+      "url": "https://towershibuya.jp/2026/12/17/237233",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2026-12-17:18:30:https://towershibuya.jp/2026/12/17/237233",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
+      "firstSeenAt": "2026-11-15T06:29:29.870Z"
     },
     {
       "title": "特典会",
@@ -3182,7 +3143,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-17:18:30:https://www.hmv.co.jp/store/event/56722/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-20T07:14:02.751Z"
     },
     {
@@ -3208,7 +3169,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-17:19:00:https://www.hmv.co.jp/store/event/56809/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-28T07:46:41.400Z"
     },
     {
@@ -3221,7 +3182,7 @@
       "url": "https://www.village-v.co.jp/event/031701/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -3234,7 +3195,7 @@
       "url": "https://www.village-v.co.jp/event/031693/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.726Z",
+      "fetchedAt": "2026-12-09T11:18:54.017Z",
       "firstSeenAt": "2026-12-02T21:37:02.402Z"
     },
     {
@@ -3247,7 +3208,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-18:17:00:https://www.hmv.co.jp/store/event/56851/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-05T07:43:50.135Z"
     },
     {
@@ -3260,7 +3221,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-18:17:00:https://www.hmv.co.jp/store/event/56757/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-21T07:05:09.039Z"
     },
     {
@@ -3299,7 +3260,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-18:19:30:https://towershibuya.jp/2026/12/18/237251",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-11-17T07:53:56.790Z"
     },
     {
@@ -3312,7 +3273,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-19:11:00:https://www.hmv.co.jp/store/event/56444/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-05T05:38:50.836Z"
     },
     {
@@ -3325,7 +3286,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-19:11:30:https://towershibuya.jp/2026/12/19/237398",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-11-19T07:23:45.059Z"
     },
     {
@@ -3338,7 +3299,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-19:11:30:https://www.hmv.co.jp/store/event/56569/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-23T04:48:04.451Z"
     },
     {
@@ -3377,7 +3338,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-19:12:00:https://www.hmv.co.jp/store/event/56645/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-01T06:01:53.804Z"
     },
     {
@@ -3390,7 +3351,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-19:12:00:https://www.hmv.co.jp/store/event/56656/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-05T06:44:13.689Z"
     },
     {
@@ -3403,7 +3364,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-19:12:00:https://www.hmv.co.jp/store/event/56357/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": null
     },
     {
@@ -3416,7 +3377,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-19:12:00:https://www.hmv.co.jp/store/event/56837/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-01T16:02:38.358Z"
     },
     {
@@ -3429,7 +3390,7 @@
       "url": "https://www.village-v.co.jp/event/031710/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -3442,7 +3403,7 @@
       "url": "https://www.village-v.co.jp/event/031678/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-11-28T07:46:41.400Z"
     },
     {
@@ -3455,7 +3416,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-19:13:00:https://towershibuya.jp/2026/12/19/238388",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-05T07:43:50.135Z"
     },
     {
@@ -3520,7 +3481,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-19:13:00:https://www.hmv.co.jp/store/event/56870/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-08T10:55:00.868Z"
     },
     {
@@ -3533,7 +3494,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-19:13:00:https://www.hmv.co.jp/store/event/56316/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": null
     },
     {
@@ -3546,7 +3507,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-19:13:00:https://www.hmv.co.jp/store/event/56828/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-02T21:37:02.402Z"
     },
     {
@@ -3559,7 +3520,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-19:13:00:https://www.hmv.co.jp/store/event/56813/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-28T07:46:41.400Z"
     },
     {
@@ -3572,7 +3533,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-19:14:00:https://www.hmv.co.jp/store/event/56804/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-26T08:14:48.591Z"
     },
     {
@@ -3585,7 +3546,7 @@
       "url": "https://www.village-v.co.jp/event/031703/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -3598,7 +3559,7 @@
       "url": "https://www.village-v.co.jp/event/031709/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -3611,7 +3572,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-19:18:00:https://www.hmv.co.jp/store/event/56587/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-26T04:45:50.215Z"
     },
     {
@@ -3624,7 +3585,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-19:19:00:https://www.hmv.co.jp/store/event/56842/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -3637,7 +3598,7 @@
       "url": "https://www.village-v.co.jp/event/031702/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -3650,7 +3611,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-20:12:00:https://towershibuya.jp/2026/12/20/238522",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-08T10:55:00.868Z"
     },
     {
@@ -3676,7 +3637,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-20:12:00:https://www.hmv.co.jp/store/event/56786/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-28T07:46:41.400Z"
     },
     {
@@ -3689,7 +3650,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-20:12:00:https://www.hmv.co.jp/store/event/56529/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-16T04:30:54.726Z"
     },
     {
@@ -3702,7 +3663,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-20:12:00:https://www.hmv.co.jp/store/event/56462/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-07T05:58:14.107Z"
     },
     {
@@ -3715,7 +3676,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-20:12:00:https://www.hmv.co.jp/store/event/56317/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": null
     },
     {
@@ -3728,7 +3689,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-20:12:00:https://www.hmv.co.jp/store/event/56694/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-11T06:16:42.683Z"
     },
     {
@@ -3741,7 +3702,7 @@
       "url": "https://www.village-v.co.jp/event/031694/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -3767,7 +3728,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-20:13:00:https://www.hmv.co.jp/store/event/56807/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-28T07:46:41.400Z"
     },
     {
@@ -3780,7 +3741,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-20:14:00:https://towershibuya.jp/2026/12/20/238159",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-01T16:02:38.358Z"
     },
     {
@@ -3806,7 +3767,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-20:14:00:https://www.hmv.co.jp/store/event/56860/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-05T07:43:50.135Z"
     },
     {
@@ -3819,7 +3780,7 @@
       "url": "https://www.village-v.co.jp/event/031645/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.726Z",
+      "fetchedAt": "2026-12-09T11:18:54.017Z",
       "firstSeenAt": "2026-11-17T07:53:56.790Z"
     },
     {
@@ -3832,7 +3793,7 @@
       "url": "https://www.village-v.co.jp/event/031698/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -3845,7 +3806,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-20:15:30:https://towershibuya.jp/2026/12/20/237710",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-11-21T07:05:09.039Z"
     },
     {
@@ -3871,7 +3832,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-20:16:00:https://www.hmv.co.jp/store/event/56695/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-11T06:16:42.683Z"
     },
     {
@@ -3884,7 +3845,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-20:19:00:https://towershibuya.jp/2026/12/20/237048",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-11-10T07:16:07.454Z"
     },
     {
@@ -3897,7 +3858,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-21:15:30:https://www.hmv.co.jp/store/event/56707/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-14T06:20:43.774Z"
     },
     {
@@ -3910,7 +3871,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-21:17:30:https://www.hmv.co.jp/store/event/56261/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": null
     },
     {
@@ -3949,7 +3910,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-21:19:00:https://towershibuya.jp/2026/12/21/238331",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-05T07:43:50.135Z"
     },
     {
@@ -3962,7 +3923,7 @@
       "url": "https://www.village-v.co.jp/event/031715/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -3975,7 +3936,7 @@
       "url": "https://www.village-v.co.jp/event/031704/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -3988,7 +3949,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-23:18:30:https://towershibuya.jp/2026/12/23/234369",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-10-31T05:39:01.368Z"
     },
     {
@@ -4001,7 +3962,7 @@
       "url": "https://www.village-v.co.jp/event/031656/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-08T10:55:00.868Z"
     },
     {
@@ -4027,7 +3988,7 @@
       "url": "https://www.village-v.co.jp/event/031705/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -4040,7 +4001,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-24:18:30:https://www.hmv.co.jp/store/event/56777/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-19T07:23:45.059Z"
     },
     {
@@ -4053,7 +4014,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-24:18:30:https://www.hmv.co.jp/store/event/56696/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-11T06:16:42.683Z"
     },
     {
@@ -4066,7 +4027,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-24:19:00:https://towershibuya.jp/2026/12/24/238435",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-06T07:29:41.435Z"
     },
     {
@@ -4079,7 +4040,7 @@
       "url": "https://www.village-v.co.jp/event/031707/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -4105,7 +4066,7 @@
       "url": "https://www.village-v.co.jp/event/031708/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -4118,7 +4079,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-25:19:00:https://www.hmv.co.jp/store/event/56840/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-05T07:43:50.135Z"
     },
     {
@@ -4131,7 +4092,7 @@
       "url": "https://www.village-v.co.jp/event/031711/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -4144,7 +4105,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-26:11:00:https://www.hmv.co.jp/store/event/56358/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": null
     },
     {
@@ -4170,7 +4131,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-26:12:00:https://www.hmv.co.jp/store/event/56778/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-24T09:52:49.806Z"
     },
     {
@@ -4183,7 +4144,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-26:12:00:https://www.hmv.co.jp/store/event/56072/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": null
     },
     {
@@ -4200,6 +4161,19 @@
       "firstSeenAt": "2026-11-16T06:26:57.629Z"
     },
     {
+      "title": "【8TURN】タワーレコード渋谷店限定先行GOODS POP-UP＆EVENT {Music Makes Magic: Christmas with MNH} 開催決定!!",
+      "artist": "8TURN",
+      "venue": "タワーレコード渋谷店",
+      "date": "2026-12-26",
+      "time": "13:00",
+      "url": "https://towershibuya.jp/2026/12/26/238540",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2026-12-26:13:00:https://towershibuya.jp/2026/12/26/238540",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
+      "firstSeenAt": "2026-12-09T11:18:46.795Z"
+    },
+    {
       "title": "特典会",
       "artist": "MEI",
       "venue": "HMV&BOOKS SHIBUYA",
@@ -4209,7 +4183,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-26:13:00:https://www.hmv.co.jp/store/event/56848/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-06T07:29:41.435Z"
     },
     {
@@ -4222,7 +4196,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-26:13:00:https://www.hmv.co.jp/store/event/56789/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-23T07:36:07.385Z"
     },
     {
@@ -4235,7 +4209,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-26:13:30:https://www.hmv.co.jp/store/event/56257/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": null
     },
     {
@@ -4248,7 +4222,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-26:13:30:https://www.hmv.co.jp/store/event/56871/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-08T10:55:00.868Z"
     },
     {
@@ -4261,7 +4235,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-26:14:00:https://www.hmv.co.jp/store/event/56863/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-06T07:29:41.435Z"
     },
     {
@@ -4274,7 +4248,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-26:16:00:https://towershibuya.jp/2026/12/26/238104",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-11-30T08:19:02.980Z"
     },
     {
@@ -4287,7 +4261,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-26:16:30:https://www.hmv.co.jp/store/event/56447/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-09T06:07:46.067Z"
     },
     {
@@ -4300,7 +4274,7 @@
       "url": "https://www.village-v.co.jp/event/031724/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-06T07:29:41.435Z"
     },
     {
@@ -4313,7 +4287,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-26:18:00:https://www.hmv.co.jp/store/event/56415/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-26T08:14:48.591Z"
     },
     {
@@ -4326,7 +4300,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-27:11:30:https://towershibuya.jp/2026/12/27/237996",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-11-27T08:29:28.907Z"
     },
     {
@@ -4365,7 +4339,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-27:12:00:https://www.hmv.co.jp/store/event/56665/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-07T05:56:52.047Z"
     },
     {
@@ -4378,7 +4352,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-27:12:00:https://www.hmv.co.jp/store/event/56829/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -4391,7 +4365,7 @@
       "url": "https://www.village-v.co.jp/event/031716/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -4404,7 +4378,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-27:12:30:https://www.hmv.co.jp/store/event/56857/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-06T07:29:41.435Z"
     },
     {
@@ -4443,8 +4417,21 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-27:13:00:https://www.hmv.co.jp/store/event/56693/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-15T06:29:29.870Z"
+    },
+    {
+      "id": "vv-all:2026-12-27:13:00:https://www.village-v.co.jp/event/031735/",
+      "title": "【甘党男子】ミニライブ＆特典会@川崎ラ チッタデッラ中央噴水広場",
+      "artist": "甘党男子",
+      "venue": "LA  CITTADELLA中央噴水広場",
+      "date": "2026-12-27",
+      "time": "13:00",
+      "url": "https://www.village-v.co.jp/event/031735/",
+      "sourceId": "vv-all",
+      "kind": "",
+      "fetchedAt": "2026-12-09T11:18:54.017Z",
+      "firstSeenAt": "2026-12-09T11:18:46.795Z"
     },
     {
       "id": "vv-all:2026-12-27:14:30:https://www.village-v.co.jp/event/031717/",
@@ -4456,7 +4443,7 @@
       "url": "https://www.village-v.co.jp/event/031717/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -4469,7 +4456,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2026-12-27:15:00:https://www.hmv.co.jp/store/event/56646/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-01T06:01:53.804Z"
     },
     {
@@ -4482,7 +4469,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-27:16:00:https://towershibuya.jp/2026/12/27/237453",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-11-19T07:23:45.059Z"
     },
     {
@@ -4495,7 +4482,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2026-12-27:17:00:https://www.hmv.co.jp/store/event/56847/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-05T07:43:50.135Z"
     },
     {
@@ -4508,7 +4495,7 @@
       "url": "https://www.village-v.co.jp/event/031720/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -4521,7 +4508,7 @@
       "url": "https://www.village-v.co.jp/event/031725/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-06T07:29:41.435Z"
     },
     {
@@ -4534,7 +4521,7 @@
       "url": "https://www.village-v.co.jp/event/031696/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -4547,7 +4534,7 @@
       "url": "https://www.village-v.co.jp/event/031712/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -4560,7 +4547,7 @@
       "url": "https://www.village-v.co.jp/event/031722/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -4573,7 +4560,7 @@
       "url": "https://www.village-v.co.jp/event/031721/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -4586,7 +4573,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2026-12-29:20:00:https://towershibuya.jp/2026/12/29/238494",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-08T10:55:00.868Z"
     },
     {
@@ -4599,7 +4586,7 @@
       "url": "https://www.village-v.co.jp/event/031706/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -4612,7 +4599,7 @@
       "url": "https://www.village-v.co.jp/event/031714/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -4625,7 +4612,7 @@
       "url": "https://www.village-v.co.jp/event/031718/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -4638,7 +4625,7 @@
       "url": "https://www.village-v.co.jp/event/031719/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -4651,7 +4638,7 @@
       "url": "https://www.village-v.co.jp/event/031713/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-04T01:03:55.745Z"
     },
     {
@@ -4664,7 +4651,7 @@
       "url": "https://www.village-v.co.jp/event/031723/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-12-08T10:55:00.868Z"
     },
     {
@@ -4677,7 +4664,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-07:19:00:https://towershibuya.jp/2027/01/07/237921",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-01T16:02:38.358Z"
     },
     {
@@ -4703,7 +4690,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-08:19:00:https://towershibuya.jp/2027/01/08/238366",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-05T07:43:50.135Z"
     },
     {
@@ -4716,7 +4703,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-09:time-unknown:https://towershibuya.jp/2027/01/09/237785",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-01T16:02:38.358Z"
     },
     {
@@ -4729,7 +4716,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2027-01-09:11:30:https://www.hmv.co.jp/store/event/56719/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-17T07:53:56.790Z"
     },
     {
@@ -4742,7 +4729,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2027-01-09:13:00:https://www.hmv.co.jp/store/event/56747/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-20T07:14:02.751Z"
     },
     {
@@ -4755,7 +4742,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-01-09:13:00:https://www.hmv.co.jp/store/event/56835/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-02T21:37:02.402Z"
     },
     {
@@ -4794,7 +4781,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2027-01-10:11:30:https://www.hmv.co.jp/store/event/56720/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-17T07:53:56.790Z"
     },
     {
@@ -4820,7 +4807,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2027-01-10:12:00:https://www.hmv.co.jp/store/event/56836/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-02T21:37:02.402Z"
     },
     {
@@ -4833,7 +4820,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2027-01-10:12:30:https://www.hmv.co.jp/store/event/56701/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-16T06:26:57.629Z"
     },
     {
@@ -4846,7 +4833,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-01-11:12:00:https://www.hmv.co.jp/store/event/56718/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-17T07:53:56.790Z"
     },
     {
@@ -4859,7 +4846,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2027-01-11:12:30:https://www.hmv.co.jp/store/event/56562/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-20T04:49:34.167Z"
     },
     {
@@ -4885,7 +4872,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2027-01-13:19:00:https://www.hmv.co.jp/store/event/56808/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-26T08:14:48.591Z"
     },
     {
@@ -4898,7 +4885,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-15:19:00:https://towershibuya.jp/2027/01/15/237824",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-01T16:02:38.358Z"
     },
     {
@@ -4911,7 +4898,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2027-01-16:12:00:https://www.hmv.co.jp/store/event/56610/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-29T05:46:51.605Z"
     },
     {
@@ -4924,7 +4911,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2027-01-16:13:00:https://www.hmv.co.jp/store/event/56723/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-21T07:05:09.039Z"
     },
     {
@@ -4937,7 +4924,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-01-16:14:00:https://www.hmv.co.jp/store/event/56586/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-25T04:40:01.969Z"
     },
     {
@@ -4950,7 +4937,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2027-01-17:10:30:https://www.hmv.co.jp/store/event/56776/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-24T09:52:49.806Z"
     },
     {
@@ -4963,7 +4950,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2027-01-17:13:00:https://www.hmv.co.jp/store/event/56759/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-21T07:05:09.039Z"
     },
     {
@@ -4976,7 +4963,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-01-17:13:00:https://www.hmv.co.jp/store/event/56611/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-29T05:46:51.605Z"
     },
     {
@@ -4989,7 +4976,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-01-17:13:00:https://www.hmv.co.jp/store/event/56507/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-18T04:32:02.925Z"
     },
     {
@@ -5002,7 +4989,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-01-17:13:00:https://www.hmv.co.jp/store/event/56724/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-21T07:05:09.039Z"
     },
     {
@@ -5015,7 +5002,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2027-01-17:14:00:https://www.hmv.co.jp/store/event/56782/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-24T09:52:49.806Z"
     },
     {
@@ -5041,7 +5028,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-22:19:00:https://towershibuya.jp/2027/01/22/238334",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-05T07:43:50.135Z"
     },
     {
@@ -5054,7 +5041,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2027-01-23:12:00:https://www.hmv.co.jp/store/event/56564/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-23T04:48:04.451Z"
     },
     {
@@ -5067,7 +5054,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-01-23:12:00:https://www.hmv.co.jp/store/event/56232/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": null
     },
     {
@@ -5080,7 +5067,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-01-23:12:00:https://www.hmv.co.jp/store/event/56650/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-04T06:19:52.297Z"
     },
     {
@@ -5093,7 +5080,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-01-23:13:00:https://www.hmv.co.jp/store/event/56801/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-25T08:30:53.472Z"
     },
     {
@@ -5106,7 +5093,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-23:14:30:https://towershibuya.jp/2027/01/23/238223",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-08T10:55:00.868Z"
     },
     {
@@ -5132,7 +5119,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-24:12:00:https://towershibuya.jp/2027/01/24/238062",
-      "fetchedAt": "2026-12-08T10:55:03.815Z",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
       "firstSeenAt": "2026-12-01T16:02:38.358Z"
     },
     {
@@ -5145,7 +5132,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2027-01-24:12:00:https://www.hmv.co.jp/store/event/56233/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-08T06:02:35.378Z"
     },
     {
@@ -5158,7 +5145,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-01-24:12:00:https://www.hmv.co.jp/store/event/56565/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-23T04:48:04.451Z"
     },
     {
@@ -5171,7 +5158,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-01-24:12:00:https://www.hmv.co.jp/store/event/56350/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": null
     },
     {
@@ -5184,7 +5171,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2027-01-24:13:00:https://www.hmv.co.jp/store/event/56802/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-25T08:30:53.472Z"
     },
     {
@@ -5210,8 +5197,21 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-01-25:15:00:https://www.hmv.co.jp/store/event/56647/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-01T06:01:53.804Z"
+    },
+    {
+      "title": "ミニライブ&特典会",
+      "artist": "ZANPA",
+      "venue": "HMVイオンモール春日部",
+      "date": "2027-01-27",
+      "time": "12:30",
+      "url": "https://www.hmv.co.jp/store/event/56880/",
+      "sourceId": "hmv-other",
+      "kind": "",
+      "id": "hmv-other:2027-01-27:12:30:https://www.hmv.co.jp/store/event/56880/",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
+      "firstSeenAt": "2026-12-09T11:18:46.795Z"
     },
     {
       "title": "【HAGANE】HAGANE 「Through the Night」 発売記念インストアイベント",
@@ -5249,7 +5249,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-01-30:14:00:https://www.hmv.co.jp/store/event/56856/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-05T07:43:50.135Z"
     },
     {
@@ -5288,7 +5288,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-01-31:12:00:https://www.hmv.co.jp/store/event/56567/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-21T04:45:00.310Z"
     },
     {
@@ -5301,7 +5301,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-01-31:12:00:https://www.hmv.co.jp/store/event/56791/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-26T08:14:48.591Z"
     },
     {
@@ -5327,7 +5327,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2027-01-31:13:00:https://www.hmv.co.jp/store/event/56391/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-23T04:48:04.451Z"
     },
     {
@@ -5340,7 +5340,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2027-01-31:13:20:https://www.hmv.co.jp/store/event/56841/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-02T21:37:02.402Z"
     },
     {
@@ -5353,7 +5353,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-01-31:13:30:https://www.hmv.co.jp/store/event/56832/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-01T16:02:38.358Z"
     },
     {
@@ -5379,8 +5379,21 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2027-02-06:12:00:https://www.hmv.co.jp/store/event/56639/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-31T05:39:01.368Z"
+    },
+    {
+      "title": "特典会",
+      "artist": "絵森 彩 (Aya Emori)",
+      "venue": "HMVエソラ池袋",
+      "date": "2027-02-06",
+      "time": "12:00",
+      "url": "https://www.hmv.co.jp/store/event/56875/",
+      "sourceId": "hmv-other",
+      "kind": "",
+      "id": "hmv-other:2027-02-06:12:00:https://www.hmv.co.jp/store/event/56875/",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
+      "firstSeenAt": "2026-12-09T11:18:46.795Z"
     },
     {
       "title": "HAGANE 「Through the Night」 発売記念インストアイベント",
@@ -5405,7 +5418,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-02-07:12:00:https://www.hmv.co.jp/store/event/56692/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-13T06:43:15.414Z"
     },
     {
@@ -5431,7 +5444,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-02-11:12:00:https://www.hmv.co.jp/store/event/56626/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-02T05:59:44.735Z"
     },
     {
@@ -5457,7 +5470,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-02-13:12:00:https://www.hmv.co.jp/store/event/56762/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-24T09:52:49.806Z"
     },
     {
@@ -5470,7 +5483,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-02-14:12:00:https://www.hmv.co.jp/store/event/56838/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-02T21:37:02.402Z"
     },
     {
@@ -5483,7 +5496,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-02-14:12:00:https://www.hmv.co.jp/store/event/56609/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-27T05:02:58.953Z"
     },
     {
@@ -5496,7 +5509,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2027-02-14:13:00:https://www.hmv.co.jp/store/event/56827/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-02T21:37:02.402Z"
     },
     {
@@ -5509,7 +5522,7 @@
       "url": "https://www.village-v.co.jp/event/031681/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-08T10:55:09.727Z",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
       "firstSeenAt": "2026-11-30T08:19:02.980Z"
     },
     {
@@ -5522,7 +5535,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-02-20:12:00:https://www.hmv.co.jp/store/event/56671/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-11T06:16:42.683Z"
     },
     {
@@ -5535,7 +5548,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-02-20:13:00:https://www.hmv.co.jp/store/event/56845/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-07T08:07:04.124Z"
     },
     {
@@ -5561,7 +5574,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-02-21:16:00:https://www.hmv.co.jp/store/event/56784/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-24T09:52:49.806Z"
     },
     {
@@ -5574,7 +5587,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2027-02-23:12:00:https://www.hmv.co.jp/store/event/56846/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-07T08:07:04.124Z"
     },
     {
@@ -5587,7 +5600,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-02-23:12:00:https://www.hmv.co.jp/store/event/56839/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-02T21:37:02.402Z"
     },
     {
@@ -5613,7 +5626,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-02-27:11:00:https://www.hmv.co.jp/store/event/56763/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-24T09:52:49.806Z"
     },
     {
@@ -5626,7 +5639,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-02-27:12:00:https://www.hmv.co.jp/store/event/56622/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-30T05:47:15.380Z"
     },
     {
@@ -5639,7 +5652,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-02-27:12:00:https://www.hmv.co.jp/store/event/56672/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-11T06:16:42.683Z"
     },
     {
@@ -5657,6 +5670,19 @@
     },
     {
       "title": "特典会",
+      "artist": "絵森 彩 (Aya Emori)",
+      "venue": "HMV三宮オーパ",
+      "date": "2027-02-27",
+      "time": "13:00",
+      "url": "https://www.hmv.co.jp/store/event/56876/",
+      "sourceId": "hmv-other",
+      "kind": "",
+      "id": "hmv-other:2027-02-27:13:00:https://www.hmv.co.jp/store/event/56876/",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
+      "firstSeenAt": "2026-12-09T11:18:46.795Z"
+    },
+    {
+      "title": "特典会",
       "artist": "明石陸",
       "venue": "HMV店舗",
       "date": "2027-02-28",
@@ -5665,7 +5691,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-02-28:12:00:https://www.hmv.co.jp/store/event/56624/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-10-30T05:47:15.380Z"
     },
     {
@@ -5678,7 +5704,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-02-28:12:00:https://www.hmv.co.jp/store/event/56764/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-24T09:52:49.806Z"
     },
     {
@@ -5691,7 +5717,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-02-28:13:00:https://www.hmv.co.jp/store/event/56792/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-29T07:25:02.717Z"
     },
     {
@@ -5704,7 +5730,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-03-06:12:00:https://www.hmv.co.jp/store/event/56751/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-20T07:14:02.751Z"
     },
     {
@@ -5717,7 +5743,7 @@
       "sourceId": "hmv-shibuya",
       "kind": "",
       "id": "hmv-shibuya:2027-03-07:12:30:https://www.hmv.co.jp/store/event/56574/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-12-07T08:07:04.124Z"
     },
     {
@@ -5730,7 +5756,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-03-13:12:00:https://www.hmv.co.jp/store/event/56641/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
       "firstSeenAt": "2026-11-02T05:59:44.735Z"
     },
     {
@@ -5743,7 +5769,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-03-13:12:15:https://www.hmv.co.jp/store/event/56575/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.557Z",
       "firstSeenAt": "2026-10-24T04:35:12.977Z"
     },
     {
@@ -5756,7 +5782,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-03-14:12:00:https://www.hmv.co.jp/store/event/56725/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.557Z",
       "firstSeenAt": "2026-11-21T07:05:09.039Z"
     },
     {
@@ -5769,7 +5795,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-03-14:12:00:https://www.hmv.co.jp/store/event/56642/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.557Z",
       "firstSeenAt": "2026-11-02T05:59:44.735Z"
     },
     {
@@ -5782,7 +5808,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-03-14:12:00:https://www.hmv.co.jp/store/event/56752/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.557Z",
       "firstSeenAt": "2026-11-20T07:14:02.751Z"
     },
     {
@@ -5795,7 +5821,7 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-03-22:11:00:https://www.hmv.co.jp/store/event/56790/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.557Z",
       "firstSeenAt": "2026-11-26T08:14:48.591Z"
     },
     {
@@ -5821,11 +5847,102 @@
       "sourceId": "hmv-other",
       "kind": "",
       "id": "hmv-other:2027-11-07:13:30:https://www.hmv.co.jp/store/event/56659/",
-      "fetchedAt": "2026-12-08T10:55:11.325Z",
+      "fetchedAt": "2026-12-09T11:18:56.557Z",
       "firstSeenAt": "2026-11-07T05:56:52.047Z"
     }
   ],
   "newEvents": [
+    {
+      "title": "【8TURN】タワーレコード渋谷店限定先行GOODS POP-UP＆EVENT {Music Makes Magic: Christmas with MNH} 開催決定!!",
+      "artist": "8TURN",
+      "venue": "タワーレコード渋谷店",
+      "date": "2026-12-26",
+      "time": "13:00",
+      "url": "https://towershibuya.jp/2026/12/26/238540",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2026-12-26:13:00:https://towershibuya.jp/2026/12/26/238540",
+      "fetchedAt": "2026-12-09T11:18:50.905Z",
+      "firstSeenAt": "2026-12-09T11:18:46.795Z"
+    },
+    {
+      "title": "特典会",
+      "artist": "絵森 彩 (Aya Emori)",
+      "venue": "HMVエソラ池袋",
+      "date": "2027-02-06",
+      "time": "12:00",
+      "url": "https://www.hmv.co.jp/store/event/56875/",
+      "sourceId": "hmv-other",
+      "kind": "",
+      "id": "hmv-other:2027-02-06:12:00:https://www.hmv.co.jp/store/event/56875/",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
+      "firstSeenAt": "2026-12-09T11:18:46.795Z"
+    },
+    {
+      "title": "特典会",
+      "artist": "絵森 彩 (Aya Emori)",
+      "venue": "HMV三宮オーパ",
+      "date": "2027-02-27",
+      "time": "13:00",
+      "url": "https://www.hmv.co.jp/store/event/56876/",
+      "sourceId": "hmv-other",
+      "kind": "",
+      "id": "hmv-other:2027-02-27:13:00:https://www.hmv.co.jp/store/event/56876/",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
+      "firstSeenAt": "2026-12-09T11:18:46.795Z"
+    },
+    {
+      "title": "ミニライブ&特典会",
+      "artist": "ZANPA",
+      "venue": "HMVイオンモール春日部",
+      "date": "2027-01-27",
+      "time": "12:30",
+      "url": "https://www.hmv.co.jp/store/event/56880/",
+      "sourceId": "hmv-other",
+      "kind": "",
+      "id": "hmv-other:2027-01-27:12:30:https://www.hmv.co.jp/store/event/56880/",
+      "fetchedAt": "2026-12-09T11:18:56.556Z",
+      "firstSeenAt": "2026-12-09T11:18:46.795Z"
+    },
+    {
+      "id": "vv-all:2026-12-16:19:00:https://www.village-v.co.jp/event/031733/",
+      "title": "YumeLia　「タイトル未定」発売記念イベント inVV渋谷本店",
+      "artist": "YumeLia",
+      "venue": "渋谷本店",
+      "date": "2026-12-16",
+      "time": "19:00",
+      "url": "https://www.village-v.co.jp/event/031733/",
+      "sourceId": "vv-all",
+      "kind": "",
+      "fetchedAt": "2026-12-09T11:18:54.017Z",
+      "firstSeenAt": "2026-12-09T11:18:46.795Z"
+    },
+    {
+      "id": "vv-all:2026-12-27:13:00:https://www.village-v.co.jp/event/031735/",
+      "title": "【甘党男子】ミニライブ＆特典会@川崎ラ チッタデッラ中央噴水広場",
+      "artist": "甘党男子",
+      "venue": "LA  CITTADELLA中央噴水広場",
+      "date": "2026-12-27",
+      "time": "13:00",
+      "url": "https://www.village-v.co.jp/event/031735/",
+      "sourceId": "vv-all",
+      "kind": "",
+      "fetchedAt": "2026-12-09T11:18:54.017Z",
+      "firstSeenAt": "2026-12-09T11:18:46.795Z"
+    },
+    {
+      "id": "vv-all:2026-12-10:19:00:https://www.village-v.co.jp/event/031699/",
+      "title": "【20SI.】 フリーライブ in VV渋谷本店",
+      "artist": "20SI.",
+      "venue": "渋谷本店",
+      "date": "2026-12-10",
+      "time": "19:00",
+      "url": "https://www.village-v.co.jp/event/031699/",
+      "sourceId": "vv-all",
+      "kind": "",
+      "fetchedAt": "2026-12-09T11:18:54.018Z",
+      "firstSeenAt": "2026-12-09T11:18:46.795Z"
+    },
     {
       "id": "vv-all:2027-01-06:19:00:https://www.village-v.co.jp/event/031723/",
       "title": "【アイオケ New Single「Love orchestra」発売記念イベント】 inVV渋谷本店",
@@ -7164,221 +7281,39 @@
       "kind": "",
       "fetchedAt": "2026-12-02T21:37:09.344Z",
       "firstSeenAt": "2026-12-02T21:37:02.402Z"
-    },
-    {
-      "title": "【幻色シアター】シングル『ジャパニ住むSTYLE』 ミニライブ＆特典会",
-      "artist": "幻色シアター",
-      "venue": "タワーレコード渋谷店",
-      "date": "2026-12-07",
-      "time": "19:00",
-      "url": "https://towershibuya.jp/2026/12/07/238068",
-      "sourceId": "tower-shibuya",
-      "kind": "",
-      "id": "tower-shibuya:2026-12-07:19:00:https://towershibuya.jp/2026/12/07/238068",
-      "fetchedAt": "2026-12-01T16:02:42.118Z",
-      "firstSeenAt": "2026-12-01T16:02:38.358Z"
-    },
-    {
-      "title": "【青木陽菜】　3rd Single「STILL HUNGRY!!」のリリースに合わせて BLUE TRIPの実施が決定！",
-      "artist": "青木陽菜",
-      "venue": "タワーレコード渋谷店",
-      "date": "2026-12-12",
-      "time": "13:00",
-      "url": "https://towershibuya.jp/2026/12/12/238125",
-      "sourceId": "tower-shibuya",
-      "kind": "",
-      "id": "tower-shibuya:2026-12-12:13:00:https://towershibuya.jp/2026/12/12/238125",
-      "fetchedAt": "2026-12-01T16:02:42.118Z",
-      "firstSeenAt": "2026-12-01T16:02:38.358Z"
-    },
-    {
-      "title": "【高橋克典】トークイベント&2ショット撮影会",
-      "artist": "高橋克典",
-      "venue": "タワーレコード渋谷店",
-      "date": "2026-12-20",
-      "time": "14:00",
-      "url": "https://towershibuya.jp/2026/12/20/238159",
-      "sourceId": "tower-shibuya",
-      "kind": "",
-      "id": "tower-shibuya:2026-12-20:14:00:https://towershibuya.jp/2026/12/20/238159",
-      "fetchedAt": "2026-12-01T16:02:42.118Z",
-      "firstSeenAt": "2026-12-01T16:02:38.358Z"
-    },
-    {
-      "title": "【CASIOPEA】『SUNSHINE & MOONLIGHT』 リリース記念インストアイベント『トークショー＆特典会(サイン色紙お渡し会)』決定！",
-      "artist": "CASIOPEA",
-      "venue": "タワーレコード渋谷店",
-      "date": "2027-01-07",
-      "time": "19:00",
-      "url": "https://towershibuya.jp/2027/01/07/237921",
-      "sourceId": "tower-shibuya",
-      "kind": "",
-      "id": "tower-shibuya:2027-01-07:19:00:https://towershibuya.jp/2027/01/07/237921",
-      "fetchedAt": "2026-12-01T16:02:42.119Z",
-      "firstSeenAt": "2026-12-01T16:02:38.358Z"
-    },
-    {
-      "title": "【wish me luck】iroha pre.「wish me luck4」release live！☆",
-      "artist": "wish me luck",
-      "venue": "タワーレコード渋谷店",
-      "date": "2027-01-09",
-      "time": "",
-      "url": "https://towershibuya.jp/2027/01/09/237785",
-      "sourceId": "tower-shibuya",
-      "kind": "",
-      "id": "tower-shibuya:2027-01-09:time-unknown:https://towershibuya.jp/2027/01/09/237785",
-      "fetchedAt": "2026-12-01T16:02:42.119Z",
-      "firstSeenAt": "2026-12-01T16:02:38.358Z"
-    },
-    {
-      "title": "【長富彩】『A Scene – The Final Landscape（シーン最期の情景）』発売記念イベント",
-      "artist": "長富彩",
-      "venue": "タワーレコード渋谷店",
-      "date": "2027-01-15",
-      "time": "19:00",
-      "url": "https://towershibuya.jp/2027/01/15/237824",
-      "sourceId": "tower-shibuya",
-      "kind": "",
-      "id": "tower-shibuya:2027-01-15:19:00:https://towershibuya.jp/2027/01/15/237824",
-      "fetchedAt": "2026-12-01T16:02:42.119Z",
-      "firstSeenAt": "2026-12-01T16:02:38.358Z"
-    },
-    {
-      "title": "【なのはな】『PIANO garden』発売記念イベント",
-      "artist": "なのはな",
-      "venue": "タワーレコード渋谷店",
-      "date": "2027-01-24",
-      "time": "12:00",
-      "url": "https://towershibuya.jp/2027/01/24/238062",
-      "sourceId": "tower-shibuya",
-      "kind": "",
-      "id": "tower-shibuya:2027-01-24:12:00:https://towershibuya.jp/2027/01/24/238062",
-      "fetchedAt": "2026-12-01T16:02:42.119Z",
-      "firstSeenAt": "2026-12-01T16:02:38.358Z"
-    },
-    {
-      "title": "ミニライブ&特典会",
-      "artist": "青木陽菜",
-      "venue": "HMVららぽーと横浜",
-      "date": "2026-12-17",
-      "time": "13:00",
-      "url": "https://www.hmv.co.jp/store/event/56760/",
-      "sourceId": "hmv-other",
-      "kind": "",
-      "id": "hmv-other:2026-12-17:13:00:https://www.hmv.co.jp/store/event/56760/",
-      "fetchedAt": "2026-12-01T16:02:46.363Z",
-      "firstSeenAt": "2026-12-01T16:02:38.358Z"
-    },
-    {
-      "title": "インストアライブ&特典会",
-      "artist": "浅倉樹々",
-      "venue": "HMV札幌ステラプレイス",
-      "date": "2026-12-19",
-      "time": "12:00",
-      "url": "https://www.hmv.co.jp/store/event/56837/",
-      "sourceId": "hmv-other",
-      "kind": "",
-      "id": "hmv-other:2026-12-19:12:00:https://www.hmv.co.jp/store/event/56837/",
-      "fetchedAt": "2026-12-01T16:02:46.363Z",
-      "firstSeenAt": "2026-12-01T16:02:38.358Z"
-    },
-    {
-      "title": "ミニライブ",
-      "artist": "CoComelon",
-      "venue": "HMV SPOT 有明ガーデン",
-      "date": "2026-12-06",
-      "time": "12:00",
-      "url": "https://www.hmv.co.jp/store/event/56831/",
-      "sourceId": "hmv-other",
-      "kind": "",
-      "id": "hmv-other:2026-12-06:12:00:https://www.hmv.co.jp/store/event/56831/",
-      "fetchedAt": "2026-12-01T16:02:46.363Z",
-      "firstSeenAt": "2026-12-01T16:02:38.358Z"
-    },
-    {
-      "title": "ミニライブ&特典会",
-      "artist": "D.O.L",
-      "venue": "HMV仙台 E BeanS",
-      "date": "2027-01-31",
-      "time": "13:30",
-      "url": "https://www.hmv.co.jp/store/event/56832/",
-      "sourceId": "hmv-other",
-      "kind": "",
-      "id": "hmv-other:2027-01-31:13:30:https://www.hmv.co.jp/store/event/56832/",
-      "fetchedAt": "2026-12-01T16:02:46.363Z",
-      "firstSeenAt": "2026-12-01T16:02:38.358Z"
-    },
-    {
-      "title": "ミニライブ&撮影会",
-      "artist": "Straight Angeli",
-      "venue": "HMV仙台 E BeanS",
-      "date": "2026-12-12",
-      "time": "12:00",
-      "url": "https://www.hmv.co.jp/store/event/56833/",
-      "sourceId": "hmv-other",
-      "kind": "",
-      "id": "hmv-other:2026-12-12:12:00:https://www.hmv.co.jp/store/event/56833/",
-      "fetchedAt": "2026-12-01T16:02:46.363Z",
-      "firstSeenAt": "2026-12-01T16:02:38.358Z"
-    },
-    {
-      "id": "vv-all:2026-12-15:14:30:https://www.village-v.co.jp/event/031692/",
-      "title": "12/15(火)@mori【あばんちゅ～る！、SHIMEN-SOCA】FREEライブ",
-      "artist": "あばんちゅ～る！、SHIMEN-SOCA",
-      "venue": "レイクタウンPLUS+・ヴィレッジヴァンガード＋PLUS",
-      "date": "2026-12-15",
-      "time": "14:30",
-      "url": "https://www.village-v.co.jp/event/031692/",
-      "sourceId": "vv-all",
-      "kind": "",
-      "fetchedAt": "2026-12-01T16:02:44.559Z",
-      "firstSeenAt": "2026-12-01T16:02:38.358Z"
-    },
-    {
-      "id": "vv-all:2026-12-12:14:00:https://www.village-v.co.jp/event/031688/",
-      "title": "【こつめちゃんサイン会＆ノベルティ配布イベントin VV渋谷本店】",
-      "artist": "こつめちゃんサイン会＆ノベルティ配布イベントin VV渋谷本店",
-      "venue": "渋谷本店",
-      "date": "2026-12-12",
-      "time": "14:00",
-      "url": "https://www.village-v.co.jp/event/031688/",
-      "sourceId": "vv-all",
-      "kind": "",
-      "fetchedAt": "2026-12-01T16:02:44.559Z",
-      "firstSeenAt": "2026-12-01T16:02:38.358Z"
     }
   ],
   "statuses": {
     "tower-shibuya": {
       "ok": true,
       "count": 51,
-      "checkedAt": "2026-12-08T10:55:03.815Z",
+      "checkedAt": "2026-12-09T11:18:50.905Z",
       "error": ""
     },
     "tower-all": {
       "ok": false,
       "count": 197,
-      "checkedAt": "2026-12-08T10:55:04.834Z",
-      "error": "HTTP 503"
+      "checkedAt": "2026-12-09T11:18:51.395Z",
+      "error": "HTTP 403"
     },
     "vv-all": {
       "ok": true,
-      "count": 49,
-      "checkedAt": "2026-12-08T10:55:09.727Z",
+      "count": 50,
+      "checkedAt": "2026-12-09T11:18:54.018Z",
       "error": ""
     },
     "hmv-shibuya": {
       "ok": true,
-      "count": 63,
-      "checkedAt": "2026-12-08T10:55:11.326Z",
+      "count": 62,
+      "checkedAt": "2026-12-09T11:18:56.557Z",
       "error": ""
     },
     "hmv-other": {
       "ok": true,
-      "count": 88,
-      "checkedAt": "2026-12-08T10:55:11.326Z",
+      "count": 90,
+      "checkedAt": "2026-12-09T11:18:56.557Z",
       "error": ""
     }
   },
-  "refreshedAt": "2026-12-08T10:55:00.868Z"
+  "refreshedAt": "2026-12-09T11:18:46.795Z"
 }
