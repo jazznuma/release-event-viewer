@@ -2679,58 +2679,6 @@
       "firstSeenAt": "2026-12-10T14:27:00.269Z"
     },
     {
-      "id": "vv-all:2026-12-30:11:30:https://www.village-v.co.jp/event/031714/",
-      "title": "【アルテミスの翼 & LunaMoon】 フリーライブ inVV渋谷本店",
-      "artist": "アルテミスの翼 & LunaMoon",
-      "venue": "渋谷本店",
-      "date": "2026-12-30",
-      "time": "11:30",
-      "url": "https://www.village-v.co.jp/event/031714/",
-      "sourceId": "vv-all",
-      "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
-      "firstSeenAt": "2026-12-28T06:28:09.376Z"
-    },
-    {
-      "id": "vv-all:2026-12-30:12:00:https://www.village-v.co.jp/event/031784/",
-      "title": "【ASOBI同盟】フリーライブ＆チェキ撮影会@川崎ラ チッタデッラ中央噴水広場",
-      "artist": "ASOBI同盟",
-      "venue": "LA  CITTADELLA中央噴水広場",
-      "date": "2026-12-30",
-      "time": "12:00",
-      "url": "https://www.village-v.co.jp/event/031784/",
-      "sourceId": "vv-all",
-      "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
-      "firstSeenAt": "2026-12-25T05:58:01.431Z"
-    },
-    {
-      "id": "vv-all:2026-12-30:14:30:https://www.village-v.co.jp/event/031706/",
-      "title": "【伊藤千由李】フリーライブ inVV渋谷本店",
-      "artist": "伊藤千由李",
-      "venue": "渋谷本店",
-      "date": "2026-12-30",
-      "time": "14:30",
-      "url": "https://www.village-v.co.jp/event/031706/",
-      "sourceId": "vv-all",
-      "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
-      "firstSeenAt": "2026-12-28T06:28:09.376Z"
-    },
-    {
-      "id": "vv-all:2026-12-30:18:00:https://www.village-v.co.jp/event/031737/",
-      "title": "【metarium】フリーライブ in VV渋谷本店",
-      "artist": "metarium",
-      "venue": "渋谷本店",
-      "date": "2026-12-30",
-      "time": "18:00",
-      "url": "https://www.village-v.co.jp/event/031737/",
-      "sourceId": "vv-all",
-      "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
-      "firstSeenAt": "2026-12-30T06:22:13.756Z"
-    },
-    {
       "id": "vv-all:2026-12-31:12:00:https://www.village-v.co.jp/event/031719/",
       "title": "【アルテミスの翼】Major 1st EP『Road to Major』ミニライブ＆特典会　inVV渋谷本店",
       "artist": "アルテミスの翼",
@@ -2740,34 +2688,21 @@
       "url": "https://www.village-v.co.jp/event/031719/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-29T07:04:19.014Z"
     },
     {
-      "id": "vv-all:2026-12-31:15:00:https://www.village-v.co.jp/event/031718/",
-      "title": "【NEOTOKYO-TRIBE】シングル『音楽が好きな人はNEOTOKYOにアクセスして下ちい。』 ミニライブ＆特典会 inVV渋谷本店",
-      "artist": "NEOTOKYO-TRIBE",
-      "venue": "渋谷本店",
-      "date": "2026-12-31",
-      "time": "15:00",
-      "url": "https://www.village-v.co.jp/event/031718/",
-      "sourceId": "vv-all",
-      "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
-      "firstSeenAt": "2026-12-29T07:04:19.014Z"
-    },
-    {
-      "id": "vv-all:2026-12-31:17:30:https://www.village-v.co.jp/event/031713/",
+      "id": "vv-all:2026-12-31:15:00:https://www.village-v.co.jp/event/031713/",
       "title": "【Luminous♡Paradox】シングル『タイトル未定』 ミニライブ＆特典会 inVV渋谷本店",
       "artist": "Luminous♡Paradox",
       "venue": "渋谷本店",
       "date": "2026-12-31",
-      "time": "17:30",
+      "time": "15:00",
       "url": "https://www.village-v.co.jp/event/031713/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
-      "firstSeenAt": "2026-12-04T01:03:55.745Z"
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
     },
     {
       "id": "vv-all:2027-01-02:13:30:https://www.village-v.co.jp/event/031779/",
@@ -2779,7 +2714,7 @@
       "url": "https://www.village-v.co.jp/event/031779/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-24T06:01:18.825Z"
     },
     {
@@ -2792,7 +2727,7 @@
       "url": "https://www.village-v.co.jp/event/031778/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-24T06:01:18.825Z"
     },
     {
@@ -2805,7 +2740,7 @@
       "url": "https://www.village-v.co.jp/event/031780/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-24T06:01:18.825Z"
     },
     {
@@ -2818,7 +2753,7 @@
       "url": "https://www.village-v.co.jp/event/031772/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-29T07:04:19.014Z"
     },
     {
@@ -2831,7 +2766,7 @@
       "url": "https://www.village-v.co.jp/event/031751/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.982Z",
       "firstSeenAt": "2026-12-26T05:51:15.808Z"
     },
     {
@@ -2844,7 +2779,7 @@
       "url": "https://www.village-v.co.jp/event/031773/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-24T06:01:18.825Z"
     },
     {
@@ -2857,7 +2792,7 @@
       "url": "https://www.village-v.co.jp/event/031806/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.982Z",
       "firstSeenAt": "2026-12-30T06:22:13.756Z"
     },
     {
@@ -2870,7 +2805,7 @@
       "url": "https://www.village-v.co.jp/event/031771/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-29T07:04:19.014Z"
     },
     {
@@ -2883,7 +2818,7 @@
       "url": "https://www.village-v.co.jp/event/031797/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-27T05:42:51.998Z"
     },
     {
@@ -2896,7 +2831,7 @@
       "url": "https://www.village-v.co.jp/event/031740/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-13T13:26:37.175Z"
     },
     {
@@ -2909,7 +2844,7 @@
       "url": "https://www.village-v.co.jp/event/031755/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-20T04:58:08.797Z"
     },
     {
@@ -2922,8 +2857,21 @@
       "url": "https://www.village-v.co.jp/event/031805/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.982Z",
       "firstSeenAt": "2026-12-29T07:04:19.014Z"
+    },
+    {
+      "title": "【ルルネージュ】1stシングル『タイトル未定』 ミニライブ＆特典会",
+      "artist": "ルルネージュ",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-05",
+      "time": "19:00",
+      "url": "https://towershibuya.jp/2027/01/05/239640",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-05:19:00:https://towershibuya.jp/2027/01/05/239640",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
     },
     {
       "title": "【衛星とカラテア】シングル『Your Light』 ミニライブ＆特典会",
@@ -2935,7 +2883,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-05:19:00:https://towershibuya.jp/2027/01/05/239346",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-29T07:04:19.014Z"
     },
     {
@@ -2948,7 +2896,7 @@
       "url": "https://www.village-v.co.jp/event/031798/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-27T05:42:51.998Z"
     },
     {
@@ -2961,7 +2909,7 @@
       "url": "https://www.village-v.co.jp/event/031768/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.982Z",
       "firstSeenAt": "2026-12-30T06:22:13.756Z"
     },
     {
@@ -2974,7 +2922,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-06:19:00:https://towershibuya.jp/2027/01/06/239349",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-29T07:04:19.014Z"
     },
     {
@@ -2987,7 +2935,7 @@
       "url": "https://www.village-v.co.jp/event/031723/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-08T10:55:00.868Z"
     },
     {
@@ -3000,7 +2948,7 @@
       "url": "https://www.village-v.co.jp/event/031793/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.982Z",
       "firstSeenAt": "2026-12-30T06:22:13.756Z"
     },
     {
@@ -3013,7 +2961,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-07:19:00:https://towershibuya.jp/2027/01/07/237921",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-01T16:02:38.358Z"
     },
     {
@@ -3052,7 +3000,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-08:19:00:https://towershibuya.jp/2027/01/08/239352",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-29T07:04:19.014Z"
     },
     {
@@ -3065,7 +3013,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-08:19:00:https://towershibuya.jp/2027/01/08/238366",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-05T07:43:50.135Z"
     },
     {
@@ -3078,7 +3026,7 @@
       "url": "https://www.village-v.co.jp/event/031796/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.982Z",
       "firstSeenAt": "2026-12-29T07:04:19.014Z"
     },
     {
@@ -3091,7 +3039,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-09:time-unknown:https://towershibuya.jp/2027/01/09/237785",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-01T16:02:38.358Z"
     },
     {
@@ -3147,6 +3095,19 @@
       "firstSeenAt": "2026-12-12T14:46:39.012Z"
     },
     {
+      "id": "vv-all:2027-01-09:13:00:https://www.village-v.co.jp/event/031803/",
+      "title": "1/9(土)@mori【wqwq × ラストブルー】合同フリーイベント",
+      "artist": "wqwq × ラストブルー",
+      "venue": "レイクタウンPLUS+・ヴィレッジヴァンガード＋PLUS",
+      "date": "2027-01-09",
+      "time": "13:00",
+      "url": "https://www.village-v.co.jp/event/031803/",
+      "sourceId": "vv-all",
+      "kind": "",
+      "fetchedAt": "2026-12-31T06:18:17.982Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
+    {
       "id": "vv-all:2027-01-09:13:00:https://www.village-v.co.jp/event/031790/",
       "title": "ARCANA PROJECT│【1月9日】 TVアニメ『悠久の愚者アズリーの、賢者のすゝめ』エンディング主題歌「ミライノビジョン」 リリースイベント決定！@ヴィレッジヴァンガード渋谷本店",
       "artist": "1月9日",
@@ -3156,7 +3117,7 @@
       "url": "https://www.village-v.co.jp/event/031790/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-28T06:28:09.376Z"
     },
     {
@@ -3186,6 +3147,32 @@
       "firstSeenAt": null
     },
     {
+      "title": "【Luminous♡Paradox】シングル『タイトル未定』 ミニライブ＆特典会",
+      "artist": "Luminous♡Paradox",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-09",
+      "time": "16:00",
+      "url": "https://towershibuya.jp/2027/01/09/239688",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-09:16:00:https://towershibuya.jp/2027/01/09/239688",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
+    {
+      "title": "【FUN×FUN】1stシングル『Honey神』 ミニライブ＆特典会",
+      "artist": "FUN×FUN",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-09",
+      "time": "19:00",
+      "url": "https://towershibuya.jp/2027/01/09/239690",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-09:19:00:https://towershibuya.jp/2027/01/09/239690",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
+    {
       "id": "vv-all:2027-01-10:11:00:https://www.village-v.co.jp/event/031761/",
       "title": "【ASOBI同盟】フリーライブ＆チェキ撮影会＠イオンモール福岡 1F ウエストコート",
       "artist": "ASOBI同盟",
@@ -3195,7 +3182,7 @@
       "url": "https://www.village-v.co.jp/event/031761/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-22T06:42:48.376Z"
     },
     {
@@ -3238,6 +3225,19 @@
       "firstSeenAt": "2026-12-02T21:37:02.402Z"
     },
     {
+      "id": "vv-all:2027-01-10:12:00:https://www.village-v.co.jp/event/031814/",
+      "title": "【甘党男子】 フリーライブ＠有明ガーデン",
+      "artist": "甘党男子",
+      "venue": "有明ガーデン３F　みんなのテラス",
+      "date": "2027-01-10",
+      "time": "12:00",
+      "url": "https://www.village-v.co.jp/event/031814/",
+      "sourceId": "vv-all",
+      "kind": "",
+      "fetchedAt": "2026-12-31T06:18:17.982Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
+    {
       "title": "【アルテミスの翼】Major 1st EP『Road to Major』ミニライブ＆特典会",
       "artist": "アルテミスの翼",
       "venue": "タワーレコード渋谷店",
@@ -3247,7 +3247,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-10:12:30:https://towershibuya.jp/2027/01/10/239354",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-29T07:04:19.014Z"
     },
     {
@@ -3273,7 +3273,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-10:13:00:https://towershibuya.jp/2027/01/10/239385",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-25T05:58:01.431Z"
     },
     {
@@ -3290,6 +3290,32 @@
       "firstSeenAt": "2026-12-20T04:58:08.797Z"
     },
     {
+      "title": "【Luminous♡Paradox】シングル『タイトル未定』 ミニライブ＆特典会",
+      "artist": "Luminous♡Paradox",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-10",
+      "time": "15:30",
+      "url": "https://towershibuya.jp/2027/01/10/239672",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-10:15:30:https://towershibuya.jp/2027/01/10/239672",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
+    {
+      "title": "【U&pia】メジャーデビューEP『JAPAN NEEDS』 ミニライブ＆特典会",
+      "artist": "U&pia",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-10",
+      "time": "17:30",
+      "url": "https://towershibuya.jp/2027/01/10/239677",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-10:17:30:https://towershibuya.jp/2027/01/10/239677",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
+    {
       "title": "【鈴木慶一】『来るべき怪物への記録と記憶 ～鈴木慶一が語る（ほとんど）全仕事』発売記念トーク＆サイン本お渡し会",
       "artist": "鈴木慶一",
       "venue": "タワーレコード渋谷店",
@@ -3299,7 +3325,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-10:19:00:https://towershibuya.jp/2027/01/10/238577",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-10T14:27:00.269Z"
     },
     {
@@ -3312,7 +3338,7 @@
       "url": "https://www.village-v.co.jp/event/031807/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.982Z",
       "firstSeenAt": "2026-12-30T06:22:13.756Z"
     },
     {
@@ -3325,7 +3351,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-11:time-unknown:https://towershibuya.jp/2027/01/11/238580",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-10T14:27:00.269Z"
     },
     {
@@ -3338,8 +3364,21 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-11:12:00:https://towershibuya.jp/2027/01/11/239267",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-26T05:51:15.808Z"
+    },
+    {
+      "title": "【衛星とカラテア】シングル『Your Light』 ミニライブ＆特典会",
+      "artist": "衛星とカラテア",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-11",
+      "time": "12:00",
+      "url": "https://towershibuya.jp/2027/01/11/239681",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-11:12:00:https://towershibuya.jp/2027/01/11/239681",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
     },
     {
       "title": "特典会",
@@ -3377,7 +3416,7 @@
       "url": "https://www.village-v.co.jp/event/031776/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-24T06:01:18.825Z"
     },
     {
@@ -3416,7 +3455,7 @@
       "url": "https://www.village-v.co.jp/event/031777/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-24T06:01:18.825Z"
     },
     {
@@ -3424,13 +3463,26 @@
       "artist": "KiraVita",
       "venue": "タワーレコード渋谷店",
       "date": "2027-01-11",
-      "time": "17:15",
+      "time": "16:00",
       "url": "https://towershibuya.jp/2027/01/11/239358",
       "sourceId": "tower-shibuya",
       "kind": "",
-      "id": "tower-shibuya:2027-01-11:17:15:https://towershibuya.jp/2027/01/11/239358",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
-      "firstSeenAt": "2026-12-30T06:22:13.756Z"
+      "id": "tower-shibuya:2027-01-11:16:00:https://towershibuya.jp/2027/01/11/239358",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
+    {
+      "title": "【IDolity】 フリーライブ",
+      "artist": "IDolity",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-11",
+      "time": "19:00",
+      "url": "https://towershibuya.jp/2027/01/11/239356",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-11:19:00:https://towershibuya.jp/2027/01/11/239356",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
     },
     {
       "title": "【UNDEЯ DOG】アルバム『ONE MORE HOPE』 ミニライブ＆特典会",
@@ -3442,7 +3494,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-12:19:00:https://towershibuya.jp/2027/01/12/239361",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-30T06:22:13.756Z"
     },
     {
@@ -3455,7 +3507,7 @@
       "url": "https://www.village-v.co.jp/event/031774/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-23T05:58:49.663Z"
     },
     {
@@ -3468,7 +3520,7 @@
       "url": "https://www.village-v.co.jp/event/031769/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-26T05:51:15.808Z"
     },
     {
@@ -3520,7 +3572,7 @@
       "url": "https://www.village-v.co.jp/event/031800/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-27T05:42:51.998Z"
     },
     {
@@ -3533,7 +3585,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-14:10:00:https://towershibuya.jp/2027/01/14/239607",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-30T06:22:13.756Z"
     },
     {
@@ -3572,7 +3624,7 @@
       "url": "https://www.village-v.co.jp/event/031794/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.982Z",
       "firstSeenAt": "2026-12-30T06:22:13.756Z"
     },
     {
@@ -3598,7 +3650,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-15:19:00:https://towershibuya.jp/2027/01/15/237824",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-01T16:02:38.358Z"
     },
     {
@@ -3611,7 +3663,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-15:20:00:https://towershibuya.jp/2027/01/15/238759",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-11T15:03:51.644Z"
     },
     {
@@ -3650,7 +3702,7 @@
       "url": "https://www.village-v.co.jp/event/031750/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.982Z",
       "firstSeenAt": "2026-12-20T04:58:08.797Z"
     },
     {
@@ -3728,8 +3780,21 @@
       "url": "https://www.village-v.co.jp/event/031808/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.982Z",
       "firstSeenAt": "2026-12-30T06:22:13.756Z"
+    },
+    {
+      "title": "【晴れのち恋】　フリーイベント",
+      "artist": "晴れのち恋",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-16",
+      "time": "19:30",
+      "url": "https://towershibuya.jp/2027/01/16/239631",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-16:19:30:https://towershibuya.jp/2027/01/16/239631",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
     },
     {
       "title": "特典会",
@@ -3767,7 +3832,7 @@
       "url": "https://www.village-v.co.jp/event/031787/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-26T05:51:15.808Z"
     },
     {
@@ -3845,7 +3910,7 @@
       "url": "https://www.village-v.co.jp/event/031785/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-26T05:51:15.808Z"
     },
     {
@@ -3884,21 +3949,21 @@
       "url": "https://www.village-v.co.jp/event/031811/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.982Z",
       "firstSeenAt": "2026-12-30T06:22:13.756Z"
     },
     {
-      "id": "vv-all:2027-01-19:19:00:https://www.village-v.co.jp/event/031812/",
-      "title": "【LunaMoon】フリーライブ inVV渋谷本店",
-      "artist": "LunaMoon",
-      "venue": "渋谷本店",
-      "date": "2027-01-19",
+      "title": "【Paledusk】NEW EP「LIVE!!」リリースイベント",
+      "artist": "Paledusk",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-20",
       "time": "19:00",
-      "url": "https://www.village-v.co.jp/event/031812/",
-      "sourceId": "vv-all",
+      "url": "https://towershibuya.jp/2027/01/20/239489",
+      "sourceId": "tower-shibuya",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
-      "firstSeenAt": "2026-12-30T06:22:13.756Z"
+      "id": "tower-shibuya:2027-01-20:19:00:https://towershibuya.jp/2027/01/20/239489",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
     },
     {
       "title": "サイン会",
@@ -3923,7 +3988,7 @@
       "url": "https://www.village-v.co.jp/event/031795/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.982Z",
       "firstSeenAt": "2026-12-30T06:22:13.756Z"
     },
     {
@@ -3936,7 +4001,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-21:19:30:https://towershibuya.jp/2027/01/21/238910",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-14T14:01:38.488Z"
     },
     {
@@ -3949,7 +4014,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-22:time-unknown:https://towershibuya.jp/2027/01/22/239146",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-19T05:09:40.082Z"
     },
     {
@@ -3962,7 +4027,7 @@
       "url": "https://www.village-v.co.jp/event/031792/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-27T05:42:51.998Z"
     },
     {
@@ -3988,8 +4053,21 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-22:19:00:https://towershibuya.jp/2027/01/22/239285",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-24T06:01:18.825Z"
+    },
+    {
+      "title": "【SUPER☆GiRLS】『シンデレラニット』発売記念リリースイベント",
+      "artist": "SUPER☆GiRLS",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-22",
+      "time": "19:00",
+      "url": "https://towershibuya.jp/2027/01/22/239469",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-22:19:00:https://towershibuya.jp/2027/01/22/239469",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-28T06:28:09.376Z"
     },
     {
       "title": "【ailly】　2nd EP「ailly2」発売記念イベント",
@@ -4001,7 +4079,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-22:19:00:https://towershibuya.jp/2027/01/22/238569",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-10T14:27:00.269Z"
     },
     {
@@ -4014,21 +4092,8 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-22:19:00:https://towershibuya.jp/2027/01/22/238334",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-05T07:43:50.135Z"
-    },
-    {
-      "title": "【SUPER☆GiRLS】『シンデレラニット』発売記念リリースイベント",
-      "artist": "SUPER☆GiRLS",
-      "venue": "タワーレコード渋谷店",
-      "date": "2027-01-22",
-      "time": "19:00",
-      "url": "https://towershibuya.jp/2027/01/22/239469",
-      "sourceId": "tower-shibuya",
-      "kind": "",
-      "id": "tower-shibuya:2027-01-22:19:00:https://towershibuya.jp/2027/01/22/239469",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
-      "firstSeenAt": "2026-12-28T06:28:09.376Z"
     },
     {
       "title": "【xikers】JAPAN 3RD SINGLE「JOY!」発売記念特典会",
@@ -4040,7 +4105,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-23:time-unknown:https://towershibuya.jp/2027/01/23/239472",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-26T05:51:15.808Z"
     },
     {
@@ -4105,7 +4170,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-23:14:30:https://towershibuya.jp/2027/01/23/238223",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-08T10:55:00.868Z"
     },
     {
@@ -4118,7 +4183,7 @@
       "url": "https://www.village-v.co.jp/event/031783/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-24T06:01:18.825Z"
     },
     {
@@ -4135,6 +4200,19 @@
       "firstSeenAt": null
     },
     {
+      "title": "【晴れのち恋】　フリーイベント",
+      "artist": "晴れのち恋",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-23",
+      "time": "19:30",
+      "url": "https://towershibuya.jp/2027/01/23/239634",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-23:19:30:https://towershibuya.jp/2027/01/23/239634",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
+    {
       "id": "vv-all:2027-01-23:20:15:https://www.village-v.co.jp/event/031813/",
       "title": "【Luminous♡Paradox】シングル『タイトル未定』 ミニライブ＆特典会 in VV渋谷本店",
       "artist": "Luminous♡Paradox",
@@ -4144,7 +4222,7 @@
       "url": "https://www.village-v.co.jp/event/031813/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.982Z",
       "firstSeenAt": "2026-12-30T06:22:13.756Z"
     },
     {
@@ -4157,7 +4235,7 @@
       "url": "https://www.village-v.co.jp/event/031781/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-24T06:01:18.825Z"
     },
     {
@@ -4170,7 +4248,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-24:12:00:https://towershibuya.jp/2027/01/24/238062",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-01T16:02:38.358Z"
     },
     {
@@ -4248,7 +4326,7 @@
       "url": "https://www.village-v.co.jp/event/031802/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-12-27T05:42:51.998Z"
     },
     {
@@ -4313,7 +4391,7 @@
       "url": "https://www.village-v.co.jp/event/031791/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.982Z",
       "firstSeenAt": "2026-12-28T06:28:09.376Z"
     },
     {
@@ -4326,7 +4404,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-28:19:00:https://towershibuya.jp/2027/01/28/239369",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-24T06:01:18.825Z"
     },
     {
@@ -4339,7 +4417,7 @@
       "url": "https://www.village-v.co.jp/event/031770/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.981Z",
       "firstSeenAt": "2026-12-23T05:58:49.663Z"
     },
     {
@@ -4365,7 +4443,7 @@
       "sourceId": "tower-shibuya",
       "kind": "",
       "id": "tower-shibuya:2027-01-29:19:00:https://towershibuya.jp/2027/01/29/239549",
-      "fetchedAt": "2026-12-30T06:22:16.604Z",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
       "firstSeenAt": "2026-12-29T07:04:19.014Z"
     },
     {
@@ -4445,6 +4523,19 @@
       "id": "tower-all:2027-01-30:19:00:https://tower.jp/store/event/2027/01/096003",
       "fetchedAt": "2026-11-16T06:27:04.934Z",
       "firstSeenAt": "2026-11-16T06:26:57.629Z"
+    },
+    {
+      "title": "【JAM HEADS】　7th Digital Single”ふゆキュン”リリース記念フリーライブツアー",
+      "artist": "JAM HEADS",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-30",
+      "time": "19:30",
+      "url": "https://towershibuya.jp/2027/01/30/239675",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-30:19:30:https://towershibuya.jp/2027/01/30/239675",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
     },
     {
       "title": "特典会",
@@ -4768,7 +4859,7 @@
       "url": "https://www.village-v.co.jp/event/031681/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
       "firstSeenAt": "2026-11-30T08:19:02.980Z"
     },
     {
@@ -5041,7 +5132,7 @@
       "url": "https://www.village-v.co.jp/event/031810/",
       "sourceId": "vv-all",
       "kind": "",
-      "fetchedAt": "2026-12-30T06:22:20.136Z",
+      "fetchedAt": "2026-12-31T06:18:17.982Z",
       "firstSeenAt": "2026-12-30T06:22:13.756Z"
     },
     {
@@ -5306,6 +5397,201 @@
     }
   ],
   "newEvents": [
+    {
+      "title": "【ルルネージュ】1stシングル『タイトル未定』 ミニライブ＆特典会",
+      "artist": "ルルネージュ",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-05",
+      "time": "19:00",
+      "url": "https://towershibuya.jp/2027/01/05/239640",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-05:19:00:https://towershibuya.jp/2027/01/05/239640",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
+    {
+      "title": "【Luminous♡Paradox】シングル『タイトル未定』 ミニライブ＆特典会",
+      "artist": "Luminous♡Paradox",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-09",
+      "time": "16:00",
+      "url": "https://towershibuya.jp/2027/01/09/239688",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-09:16:00:https://towershibuya.jp/2027/01/09/239688",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
+    {
+      "title": "【FUN×FUN】1stシングル『Honey神』 ミニライブ＆特典会",
+      "artist": "FUN×FUN",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-09",
+      "time": "19:00",
+      "url": "https://towershibuya.jp/2027/01/09/239690",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-09:19:00:https://towershibuya.jp/2027/01/09/239690",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
+    {
+      "title": "【Luminous♡Paradox】シングル『タイトル未定』 ミニライブ＆特典会",
+      "artist": "Luminous♡Paradox",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-10",
+      "time": "15:30",
+      "url": "https://towershibuya.jp/2027/01/10/239672",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-10:15:30:https://towershibuya.jp/2027/01/10/239672",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
+    {
+      "title": "【U&pia】メジャーデビューEP『JAPAN NEEDS』 ミニライブ＆特典会",
+      "artist": "U&pia",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-10",
+      "time": "17:30",
+      "url": "https://towershibuya.jp/2027/01/10/239677",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-10:17:30:https://towershibuya.jp/2027/01/10/239677",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
+    {
+      "title": "【衛星とカラテア】シングル『Your Light』 ミニライブ＆特典会",
+      "artist": "衛星とカラテア",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-11",
+      "time": "12:00",
+      "url": "https://towershibuya.jp/2027/01/11/239681",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-11:12:00:https://towershibuya.jp/2027/01/11/239681",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
+    {
+      "title": "【KiraVita】 フリーライブ",
+      "artist": "KiraVita",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-11",
+      "time": "16:00",
+      "url": "https://towershibuya.jp/2027/01/11/239358",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-11:16:00:https://towershibuya.jp/2027/01/11/239358",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
+    {
+      "title": "【IDolity】 フリーライブ",
+      "artist": "IDolity",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-11",
+      "time": "19:00",
+      "url": "https://towershibuya.jp/2027/01/11/239356",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-11:19:00:https://towershibuya.jp/2027/01/11/239356",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
+    {
+      "title": "【晴れのち恋】　フリーイベント",
+      "artist": "晴れのち恋",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-16",
+      "time": "19:30",
+      "url": "https://towershibuya.jp/2027/01/16/239631",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-16:19:30:https://towershibuya.jp/2027/01/16/239631",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
+    {
+      "title": "【Paledusk】NEW EP「LIVE!!」リリースイベント",
+      "artist": "Paledusk",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-20",
+      "time": "19:00",
+      "url": "https://towershibuya.jp/2027/01/20/239489",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-20:19:00:https://towershibuya.jp/2027/01/20/239489",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
+    {
+      "title": "【晴れのち恋】　フリーイベント",
+      "artist": "晴れのち恋",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-23",
+      "time": "19:30",
+      "url": "https://towershibuya.jp/2027/01/23/239634",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-23:19:30:https://towershibuya.jp/2027/01/23/239634",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
+    {
+      "title": "【JAM HEADS】　7th Digital Single”ふゆキュン”リリース記念フリーライブツアー",
+      "artist": "JAM HEADS",
+      "venue": "タワーレコード渋谷店",
+      "date": "2027-01-30",
+      "time": "19:30",
+      "url": "https://towershibuya.jp/2027/01/30/239675",
+      "sourceId": "tower-shibuya",
+      "kind": "",
+      "id": "tower-shibuya:2027-01-30:19:30:https://towershibuya.jp/2027/01/30/239675",
+      "fetchedAt": "2026-12-31T06:18:14.899Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
+    {
+      "id": "vv-all:2027-01-10:12:00:https://www.village-v.co.jp/event/031814/",
+      "title": "【甘党男子】 フリーライブ＠有明ガーデン",
+      "artist": "甘党男子",
+      "venue": "有明ガーデン３F　みんなのテラス",
+      "date": "2027-01-10",
+      "time": "12:00",
+      "url": "https://www.village-v.co.jp/event/031814/",
+      "sourceId": "vv-all",
+      "kind": "",
+      "fetchedAt": "2026-12-31T06:18:17.982Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
+    {
+      "id": "vv-all:2027-01-09:13:00:https://www.village-v.co.jp/event/031803/",
+      "title": "1/9(土)@mori【wqwq × ラストブルー】合同フリーイベント",
+      "artist": "wqwq × ラストブルー",
+      "venue": "レイクタウンPLUS+・ヴィレッジヴァンガード＋PLUS",
+      "date": "2027-01-09",
+      "time": "13:00",
+      "url": "https://www.village-v.co.jp/event/031803/",
+      "sourceId": "vv-all",
+      "kind": "",
+      "fetchedAt": "2026-12-31T06:18:17.982Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
+    {
+      "id": "vv-all:2026-12-31:15:00:https://www.village-v.co.jp/event/031713/",
+      "title": "【Luminous♡Paradox】シングル『タイトル未定』 ミニライブ＆特典会 inVV渋谷本店",
+      "artist": "Luminous♡Paradox",
+      "venue": "渋谷本店",
+      "date": "2026-12-31",
+      "time": "15:00",
+      "url": "https://www.village-v.co.jp/event/031713/",
+      "sourceId": "vv-all",
+      "kind": "",
+      "fetchedAt": "2026-12-31T06:18:17.984Z",
+      "firstSeenAt": "2026-12-31T06:18:11.901Z"
+    },
     {
       "title": "【KiraVita】 フリーライブ",
       "artist": "KiraVita",
@@ -5916,195 +6202,39 @@
       "kind": "",
       "fetchedAt": "2026-12-25T05:58:07.935Z",
       "firstSeenAt": "2026-12-25T05:58:01.431Z"
-    },
-    {
-      "title": "【KITAMI】「KIN-GYO」リリース記念DJイベント",
-      "artist": "KITAMI",
-      "venue": "タワーレコード渋谷店",
-      "date": "2027-01-22",
-      "time": "19:00",
-      "url": "https://towershibuya.jp/2027/01/22/239285",
-      "sourceId": "tower-shibuya",
-      "kind": "",
-      "id": "tower-shibuya:2027-01-22:19:00:https://towershibuya.jp/2027/01/22/239285",
-      "fetchedAt": "2026-12-24T06:01:23.310Z",
-      "firstSeenAt": "2026-12-24T06:01:18.825Z"
-    },
-    {
-      "title": "【メイ・シモネス】『Howl』リリース記念 インストア・イベント",
-      "artist": "メイ・シモネス",
-      "venue": "タワーレコード渋谷店",
-      "date": "2027-01-28",
-      "time": "19:00",
-      "url": "https://towershibuya.jp/2027/01/28/239369",
-      "sourceId": "tower-shibuya",
-      "kind": "",
-      "id": "tower-shibuya:2027-01-28:19:00:https://towershibuya.jp/2027/01/28/239369",
-      "fetchedAt": "2026-12-24T06:01:23.310Z",
-      "firstSeenAt": "2026-12-24T06:01:18.825Z"
-    },
-    {
-      "id": "vv-all:2027-01-23:17:45:https://www.village-v.co.jp/event/031783/",
-      "title": "【Find=i】 フリーライブ　inVV渋谷本店",
-      "artist": "Find=i",
-      "venue": "渋谷本店",
-      "date": "2027-01-23",
-      "time": "17:45",
-      "url": "https://www.village-v.co.jp/event/031783/",
-      "sourceId": "vv-all",
-      "kind": "",
-      "fetchedAt": "2026-12-24T06:01:29.452Z",
-      "firstSeenAt": "2026-12-24T06:01:18.825Z"
-    },
-    {
-      "id": "vv-all:2027-01-23:20:15:https://www.village-v.co.jp/event/031781/",
-      "title": "【SAWAGE】 フリーライブ inVV渋谷本店",
-      "artist": "SAWAGE",
-      "venue": "渋谷本店",
-      "date": "2027-01-23",
-      "time": "20:15",
-      "url": "https://www.village-v.co.jp/event/031781/",
-      "sourceId": "vv-all",
-      "kind": "",
-      "fetchedAt": "2026-12-24T06:01:29.452Z",
-      "firstSeenAt": "2026-12-24T06:01:18.825Z"
-    },
-    {
-      "id": "vv-all:2027-01-02:19:00:https://www.village-v.co.jp/event/031780/",
-      "title": "【NEOTOKYO-TRIBE】シングル『音楽が好きな人はNEOTOKYOにアクセスして下ちい。』 ミニライブ＆特典会 inVV渋谷本店",
-      "artist": "NEOTOKYO-TRIBE",
-      "venue": "渋谷本店",
-      "date": "2027-01-02",
-      "time": "19:00",
-      "url": "https://www.village-v.co.jp/event/031780/",
-      "sourceId": "vv-all",
-      "kind": "",
-      "fetchedAt": "2026-12-24T06:01:29.452Z",
-      "firstSeenAt": "2026-12-24T06:01:18.825Z"
-    },
-    {
-      "id": "vv-all:2027-01-02:13:30:https://www.village-v.co.jp/event/031779/",
-      "title": "【Luminous♡Paradox】シングル『タイトル未定』 ミニライブ＆特典会 in VV渋谷本店",
-      "artist": "Luminous♡Paradox",
-      "venue": "渋谷本店",
-      "date": "2027-01-02",
-      "time": "13:30",
-      "url": "https://www.village-v.co.jp/event/031779/",
-      "sourceId": "vv-all",
-      "kind": "",
-      "fetchedAt": "2026-12-24T06:01:29.452Z",
-      "firstSeenAt": "2026-12-24T06:01:18.825Z"
-    },
-    {
-      "id": "vv-all:2027-01-02:16:00:https://www.village-v.co.jp/event/031778/",
-      "title": "【アルテミスの翼】Major 1st EP『Road to Major』ミニライブ＆特典会　inVV渋谷本店",
-      "artist": "アルテミスの翼",
-      "venue": "渋谷本店",
-      "date": "2027-01-02",
-      "time": "16:00",
-      "url": "https://www.village-v.co.jp/event/031778/",
-      "sourceId": "vv-all",
-      "kind": "",
-      "fetchedAt": "2026-12-24T06:01:29.452Z",
-      "firstSeenAt": "2026-12-24T06:01:18.825Z"
-    },
-    {
-      "id": "vv-all:2027-01-11:15:00:https://www.village-v.co.jp/event/031777/",
-      "title": "【Pretty Chuu】 フリーライブ",
-      "artist": "Pretty Chuu",
-      "venue": "横浜ビブレ Niigoひろば",
-      "date": "2027-01-11",
-      "time": "15:00",
-      "url": "https://www.village-v.co.jp/event/031777/",
-      "sourceId": "vv-all",
-      "kind": "",
-      "fetchedAt": "2026-12-24T06:01:29.452Z",
-      "firstSeenAt": "2026-12-24T06:01:18.825Z"
-    },
-    {
-      "id": "vv-all:2027-01-11:12:00:https://www.village-v.co.jp/event/031776/",
-      "title": "【衛星とカラテア】シングル『Your Light』 ミニライブ＆特典会",
-      "artist": "衛星とカラテア",
-      "venue": "横浜ビブレ Niigoひろば",
-      "date": "2027-01-11",
-      "time": "12:00",
-      "url": "https://www.village-v.co.jp/event/031776/",
-      "sourceId": "vv-all",
-      "kind": "",
-      "fetchedAt": "2026-12-24T06:01:29.452Z",
-      "firstSeenAt": "2026-12-24T06:01:18.825Z"
-    },
-    {
-      "id": "vv-all:2027-01-03:16:00:https://www.village-v.co.jp/event/031773/",
-      "title": "【アルテミスの翼】Major 1st EP『Road to Major』ミニライブ＆特典会　inVV渋谷本店",
-      "artist": "アルテミスの翼",
-      "venue": "渋谷本店",
-      "date": "2027-01-03",
-      "time": "16:00",
-      "url": "https://www.village-v.co.jp/event/031773/",
-      "sourceId": "vv-all",
-      "kind": "",
-      "fetchedAt": "2026-12-24T06:01:29.452Z",
-      "firstSeenAt": "2026-12-24T06:01:18.825Z"
-    },
-    {
-      "id": "vv-all:2027-01-03:19:00:https://www.village-v.co.jp/event/031772/",
-      "title": "【Luminous♡Paradox】シングル『タイトル未定』 ミニライブ＆特典会 in VV渋谷本店",
-      "artist": "Luminous♡Paradox",
-      "venue": "渋谷本店",
-      "date": "2027-01-03",
-      "time": "19:00",
-      "url": "https://www.village-v.co.jp/event/031772/",
-      "sourceId": "vv-all",
-      "kind": "",
-      "fetchedAt": "2026-12-24T06:01:29.452Z",
-      "firstSeenAt": "2026-12-24T06:01:18.825Z"
-    },
-    {
-      "id": "vv-all:2027-01-03:13:00:https://www.village-v.co.jp/event/031771/",
-      "title": "【NEOTOKYO-TRIBE】シングル『音楽が好きな人はNEOTOKYOにアクセスして下ちい。』 ミニライブ＆特典会 inVV渋谷本店",
-      "artist": "NEOTOKYO-TRIBE",
-      "venue": "渋谷本店",
-      "date": "2027-01-03",
-      "time": "13:00",
-      "url": "https://www.village-v.co.jp/event/031771/",
-      "sourceId": "vv-all",
-      "kind": "",
-      "fetchedAt": "2026-12-24T06:01:29.452Z",
-      "firstSeenAt": "2026-12-24T06:01:18.825Z"
     }
   ],
   "statuses": {
     "tower-shibuya": {
       "ok": true,
-      "count": 27,
-      "checkedAt": "2026-12-30T06:22:16.604Z",
+      "count": 38,
+      "checkedAt": "2026-12-31T06:18:14.899Z",
       "error": ""
     },
     "tower-all": {
       "ok": false,
       "count": 197,
-      "checkedAt": "2026-12-30T06:22:17.129Z",
+      "checkedAt": "2026-12-31T06:18:15.393Z",
       "error": "HTTP 403"
     },
     "vv-all": {
       "ok": true,
-      "count": 49,
-      "checkedAt": "2026-12-30T06:22:20.136Z",
+      "count": 45,
+      "checkedAt": "2026-12-31T06:18:17.984Z",
       "error": ""
     },
     "hmv-shibuya": {
       "ok": false,
       "count": 53,
-      "checkedAt": "2026-12-30T06:22:21.665Z",
+      "checkedAt": "2026-12-31T06:18:20.075Z",
       "error": "イベントを抽出できず、保存済み情報を維持しました"
     },
     "hmv-other": {
       "ok": false,
       "count": 82,
-      "checkedAt": "2026-12-30T06:22:21.665Z",
+      "checkedAt": "2026-12-31T06:18:20.075Z",
       "error": "イベントを抽出できず、保存済み情報を維持しました"
     }
   },
-  "refreshedAt": "2026-12-30T06:22:13.756Z"
+  "refreshedAt": "2026-12-31T06:18:11.901Z"
 }
