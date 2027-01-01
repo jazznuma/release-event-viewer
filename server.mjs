@@ -52,6 +52,7 @@ async function sendHome(res) {
   let html = await readFile(join(root, 'index.html'), 'utf8');
   const bootstrap = JSON.stringify(stored).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
   html = html.replace('__INITIAL_EVENT_DATA__', bootstrap);
+  html = html.replace('__STATIC_EVENT_LIST__', '');
   res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' });
   res.end(html);
 }

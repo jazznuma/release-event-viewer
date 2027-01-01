@@ -60,6 +60,40 @@ npm run build:pages
 
 生成先は `site/` です。ローカルサーバーでは `data/events.json` を、取得に失敗して保存データがない場合は `data/seed-events.json` を表示します。
 
+## AI向けインターフェース（AIO）
+
+AIエージェントが定期的に情報を拾えるよう、Pagesビルド時に機械可読な
+静的ファイルを生成します。HTMLページ（全データを埋め込み）を解析する必要は
+ありません。
+
+| ファイル | 内容 |
+| --- | --- |
+| `llms.txt` | AI向けの入口。エンドポイントと拾い方の説明 |
+| `api/meta.json` | `newHash`・更新日時・件数・情報源の状態。まずこれだけ確認し、`newHash` が変わっていなければ終了 |
+| `api/new.json` | 直近7日間に新たに取得したイベント（`firstSeenAt` 付き） |
+| `api/upcoming.json` | 開催日が今日以降のイベントのみ |
+| `index.md` | ページのMarkdown版（今後のイベントを日付ごとに一覧） |
+| `feed.xml` | 新着イベントのAtomフィード |
+| `sitemap.xml` | サイトマップ |
+
+イベントのフィールドは `id` / `date` / `time` / `artist` / `title` /
+`venue` / `source` / `url`（公式ページ）です。定期取得では `meta.json` の
+`newHash`（新着イベントID集合のハッシュ）を前回と比較し、変わったときだけ
+`new.json` を `id` で差分を取るのが効率的です。`refreshedAt` は新着がなくても
+更新のたびに変わるため、判定には使いません。掲載内容は変更になることがあるため、
+来店・申込の前には `url` の公式情報を確認してください。
+
+`llms.txt` は llmstxt.org の v2.1 形式（H1・要約・`Base URL:`・H2セクションの
+リンク一覧）で、HTMLからは `rel="describedby"` で参照しています。
+Markdown版は `rel="alternate" type="text/markdown"` です。
+なおGoogleは、生成AI検索（AI Overviews / AI Mode）に出るために
+llms.txt等の特別なファイルは不要で、置いても検索での見え方は変わらないと
+公式ガイドで説明しています。これらのファイルは、検索順位のためではなく、
+AIエージェントが直接読みに来たときに効率よく拾えるようにするためのものです。
+ブラウザ内のAIエージェント向けに、WebMCP（ドラフト仕様・Chromeの
+オリジントライアル）の `search_release_events` ツールも登録しています
+（対応ブラウザ以外では何もしません）。
+
 ## 主なファイル
 
 - `app.js` — カレンダー、フィルター、一覧表示

@@ -192,3 +192,31 @@ function loadEvents() {
   }
 }
 loadEvents();
+
+// WebMCP (draft, Chrome origin trial): expose event search as a callable
+// tool for in-browser AI agents. Feature-detected; no-op elsewhere.
+try {
+  navigator.modelContext?.registerTool({
+    name: 'search_release_events',
+    description: 'Search upcoming Tower Records / HMV / Village Vanguard release events by artist, title, venue, or date (YYYY-MM-DD). Returns matching events with official URLs.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        query: { type: 'string', description: 'Artist, title, or venue keyword' },
+        date: { type: 'string', description: 'Event date, YYYY-MM-DD' },
+      },
+    },
+    execute: async ({ query = '', date = '' } = {}) => {
+      const term = String(query).toLocaleLowerCase('ja');
+      const results = events
+        .filter((event) => (!date || event.date === date)
+          && `${event.title} ${event.artist} ${event.venue}`.toLocaleLowerCase('ja').includes(term))
+        .slice(0, 50)
+        .map((event) => ({
+          date: event.date, time: event.time || null, artist: event.artist,
+          title: event.title, venue: event.venue, url: event.url,
+        }));
+      return { content: [{ type: 'text', text: JSON.stringify(results) }] };
+    },
+  })?.catch?.(() => {});
+} catch { /* WebMCP unavailable; the page works without it. */ }
